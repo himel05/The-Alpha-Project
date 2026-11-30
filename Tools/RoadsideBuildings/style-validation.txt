@@ -1,0 +1,8 @@
+Wasteland village visual pass
+Backup: Backups/WastelandVillage-20261125-170344
+Reference area renderers/colliders disabled: 3
+Buildings grounded on real terrain: 57
+Terrain layers: 4; dormant vegetation variants: 135
+Imported asphalt/centre/edge markings applied to 26 splines; sidewalk modules=970
+Street assets: lamps=20; power poles=13; signs=6; abandoned vehicles=7; concrete boundaries=0
+PASS: terrain heights, tree counts and spline routes preserved; road collider rebuilt; supported materials.

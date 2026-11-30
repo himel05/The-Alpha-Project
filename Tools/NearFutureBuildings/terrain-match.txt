@@ -1,0 +1,15 @@
+Terrain matched to buildings: saturation x0.5, grey mix 0.12
+LAYER WastelandSand Weathered -> Assets/Environment/NearFutureBuildings/TerrainMatched/NF Muted WastelandSand Weathered.png (1024x1024)
+LAYER CrackedEarth Weathered -> Assets/Environment/NearFutureBuildings/TerrainMatched/NF Muted CrackedEarth Weathered.png (1024x1024)
+LAYER AshenMoss Weathered -> Assets/Environment/NearFutureBuildings/TerrainMatched/NF Muted AshenMoss Weathered.png (1024x1024)
+LAYER BrokenConcrete Weathered -> Assets/Environment/NearFutureBuildings/TerrainMatched/NF Muted BrokenConcrete Weathered.png (1024x1024)
+TERRAIN Terrain_(1000.00, 0.00, 1200.00) (Assets/TerrainData_0109c4b9-9655-44f1-8a7d-b80087524e4b.asset) layers=4
+TERRAIN Terrain_(1000.00, 0.00, -800.00) (Assets/TerrainData_af24de14-c921-468a-8f6c-17b02ffa4685.asset) layers=4
+TERRAIN Terrain_(0.00, 0.00, 1200.00) (Assets/TerrainData_5261e26d-cfae-4125-abbd-1300b283c4f0.asset) layers=4
+TERRAIN Terrain_(-1000.00, 0.00, 200.00) (Assets/TerrainData_08a8338e-88a6-4081-b1ab-87e3767e9b13.asset) layers=4
+TERRAIN basic test map (Assets/New Terrain.asset) layers=4
+TERRAIN Terrain_(1000.00, 0.00, 200.00) (Assets/TerrainData_bbbcaf8e-e714-4b07-92ca-043770511b7e.asset) layers=4
+TERRAIN Terrain_(0.00, 0.00, -800.00) (Assets/TerrainData_c6cf6f06-3a3b-4594-98ca-938a639748dc.asset) layers=4
+TERRAIN Terrain_(-1000.00, 0.00, 1200.00) (Assets/TerrainData_408a094d-0679-4564-af29-2b68437e7e5b.asset) layers=4
+TERRAIN Terrain_(-1000.00, 0.00, -800.00) (Assets/TerrainData_85de58eb-8263-4de4-93ca-94a7329d0c0b.asset) layers=4
+TerrainData backup: Backups\NearFutureBuildings_20261129-005739/TerrainData

@@ -1,0 +1,56 @@
+Roadside permanent buildings
+Scene backup: Backups/ExplorationBlockout-before-roadside-buildings-20261125-144608.unity
+PLACE Permanent House 01 (Cabin_01) Exploration Area (114.18, 645.82) ground=0.00 area=inside
+PLACE Permanent House 02 (Cabin_02) Exploration Area (66.18, 645.93) ground=0.00 area=inside
+SKIP Exploration Area (92.28, 678.30) too close to road (-2.5m)
+SKIP Exploration Area (92.29, 726.30) too close to road (-2.4m)
+PLACE Permanent House 03 (Cabin_03) Exploration Area (156.69, 678.29) ground=0.00 area=inside
+PLACE Permanent House 04 (Cabin_01) Exploration Area (156.70, 726.29) ground=0.00 area=inside
+SKIP Exploration Area (176.12, 678.42) near an existing structure
+PLACE Permanent House 05 (Cabin_02) Exploration Area (224.12, 678.48) ground=0.00 area=inside
+PLACE Permanent House 06 (Cabin_03) Exploration Area (112.23, 727.24) ground=0.00 area=inside
+PLACE Permanent House 07 (Cabin_01) Exploration Area (112.11, 768.75) ground=0.00 area=inside
+PLACE Permanent House 08 (Cabin_02) Exploration Area (111.99, 810.26) ground=0.00 area=inside
+PLACE Permanent House 09 (Cabin_03) Exploration Area (178.09, 725.25) ground=0.00 area=inside
+PLACE Permanent House 10 (Cabin_01) Exploration Area (178.09, 768.43) ground=0.00 area=inside
+PLACE Permanent House 11 (Cabin_02) Exploration Area (178.10, 811.61) ground=0.00 area=inside
+SKIP Exploration Area (237.40, 672.45) near an existing structure
+PLACE Permanent House 12 (Cabin_03) Exploration Area (294.61, 674.29) ground=0.00 area=inside
+PLACE Permanent House 13 (Cabin_01) Exploration Area (355.60, 676.26) ground=0.00 area=outside
+SKIP Main Junction (604.28, 877.53) too close to road (2.0m)
+PLACE Permanent House 14 (Cabin_02) Main Junction (660.12, 850.59) ground=0.00 area=outside
+SKIP Main Junction (582.42, 832.93) too close to road (10.2m)
+PLACE Permanent House 15 (Cabin_03) Main Junction (637.83, 805.11) ground=0.00 area=outside
+PLACE Permanent House 16 (Cabin_01) Main Junction (556.94, 782.85) ground=0.00 area=outside
+PLACE Permanent House 17 (Cabin_02) Main Junction (612.13, 754.60) ground=0.00 area=outside
+SKIP Main Junction (668.49, 952.08) too close to road (0.3m)
+PLACE Permanent House 18 (Cabin_03) Main Junction (606.75, 946.43) ground=0.00 area=outside
+PLACE Permanent House 19 (Cabin_01) Main Junction (659.94, 1039.23) ground=0.00 area=outside
+PLACE Permanent House 20 (Cabin_02) Main Junction (598.35, 1032.07) ground=0.57 area=outside
+PLACE Permanent House 21 (Cabin_03) Main Junction (873.06, 1111.56) ground=0.00 area=outside
+PLACE Permanent House 22 (Cabin_01) Main Junction (765.69, 1016.62) ground=0.00 area=outside
+PLACE Permanent House 23 (Cabin_02) Gunner Settlement (598.06, 1868.52) ground=1.20 area=outside
+PLACE Permanent House 24 (Cabin_03) Gunner Settlement (611.13, 1807.92) ground=1.19 area=outside
+PLACE Permanent House 25 (Cabin_01) Gunner Settlement (545.16, 1856.94) ground=1.80 area=outside
+PLACE Permanent House 26 (Cabin_02) Gunner Settlement (558.32, 1796.36) ground=1.83 area=outside
+PLACE Permanent House 27 (Cabin_03) Gunner Settlement (469.94, 1841.06) ground=2.36 area=outside
+PLACE Permanent House 28 (Cabin_01) Gunner Settlement (482.32, 1780.31) ground=2.78 area=outside
+PLACE Permanent House 29 (Cabin_02) Gunner Settlement (379.51, 1823.80) ground=2.87 area=outside
+SKIP Gunner Settlement (390.62, 1762.81) too close to road (-3.8m)
+PLACE Permanent House 30 (Cabin_03) Gunner Settlement (663.00, 1872.00) ground=0.48 area=inside
+PLACE Permanent House 31 (Cabin_01) Gunner Settlement (700.00, 1852.00) ground=0.30 area=inside
+PLACE Permanent House 32 (Cabin_02) Gunner Settlement (687.00, 1903.00) ground=0.32 area=inside
+PLACE Permanent House 33 (Cabin_03) Gunner Settlement (646.00, 1900.00) ground=0.66 area=inside
+PLACE Permanent House 34 (Cabin_01) Outside House Area (-330.00, -355.00) ground=14.62 area=inside
+PLACE Permanent House 35 (Cabin_02) Outside House Area (-294.00, -355.00) ground=14.87 area=inside
+PLACE Permanent House 36 (Cabin_03) Outside House Area (-260.00, -355.00) ground=14.49 area=inside
+PLACE Permanent House 37 (Cabin_01) Outside House Area (-334.00, -315.00) ground=13.68 area=inside
+SKIP Outside House Area (-295.00, -315.00) not beside a road (97.0m)
+SKIP Outside House Area (-255.00, -315.00) not beside a road (95.9m)
+PLACE Permanent House 38 (Cabin_02) Outside House Area (-375.00, -330.00) ground=11.44 area=outside
+PLACE Permanent House 39 (Cabin_03) Outside House Area (-215.00, -330.00) ground=14.22 area=outside
+PLACE Permanent House 40 (Cabin_01) Eastern Connecting Road (342.12, 704.40) ground=0.00 area=outside
+SKIP Eastern Connecting Road (408.61, 731.51) too close to road (11.2m)
+PLACE Permanent House 41 (Cabin_02) Eastern Connecting Road (480.67, 765.88) ground=0.00 area=outside
+SKIP Eastern Connecting Road (541.76, 799.62) near an existing structure
+TOTAL 41 buildings; inside areas=20; outside areas=21

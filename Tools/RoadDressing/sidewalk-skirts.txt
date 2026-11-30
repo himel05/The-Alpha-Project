@@ -1,0 +1,5 @@
+Sidewalk mesh: 23052 vertices, 2 submeshes
+Triangles 11526, steep (side) triangles 3842
+Open edges closed with walls: 5434
+Wall material OldPavement-49658c6e81bdb5542adfcb43a4324d86
+Backup: Backups/RoadDressing_20261129-202823/ExplorationBlockout.unity

@@ -1,0 +1,24 @@
+Forest camps
+Patch 0 centre (1216, 773) radius (215, 245) existing trees 766
+Patch 1 centre (1015, 1332) radius (231, 230) existing trees 149
+Patch 2 centre (407, 1605) radius (247, 245) existing trees 101
+Patch 3 centre (-58, 1155) radius (215, 230) existing trees 644
+Patch 4 centre (-311, 617) radius (231, 245) existing trees 301
+Patch 5 centre (-75, -6) radius (247, 230) existing trees 117
+Patch 6 centre (573, -16) radius (215, 245) existing trees 186
+Patch 7 centre (1132, 185) radius (231, 230) existing trees 616
+Backup: Backups/ForestCamps_20261129-201351
+Buildings kept clear of trees: 321 colliders
+Trees scaled x2 height, x1.4 width: 24804
+Ground Terrain_(1000.00, 0.00, 200.00): 1117 alphamap texels (1.95 m each) painted with NF Muted CrackedEarth Weathered, grass cells cleared 0
+Ground Terrain_(-1000.00, 0.00, 1200.00): 27 alphamap texels (1.95 m each) painted with NF Muted CrackedEarth Weathered, grass cells cleared 0
+Ground basic test map: 25 alphamap texels (1.95 m each) painted with NF Muted CrackedEarth Weathered, grass cells cleared 0
+Ground Terrain_(1000.00, 0.00, 1200.00): 18 alphamap texels (1.95 m each) painted with NF Muted CrackedEarth Weathered, grass cells cleared 0
+Ground Terrain_(-1000.00, 0.00, 200.00): 923 alphamap texels (1.95 m each) painted with NF Muted CrackedEarth Weathered, grass cells cleared 0
+Removed trees in clearings/trails/near buildings: 72 (near buildings 9)
+Added trees: 5455 (dead trunks 825), bushes: 8256
+Pack scale: 1.11
+Camp 1 'Hunter's Camp' patch 0 at (1283, 711) ground 7.3; trail 556 m, max grade 15%, road was 570 m away
+Camp 2 'Scavenger's Camp' patch 3 at (-124, 1195) ground 6.1; trail 85 m, max grade 11%, road was 100 m away
+Camp 3 'Survivor's Rest' patch 4 at (-311, 617) ground 0.0; trail 320 m, max grade 0%, road was 334 m away
+Tree instances now: 33060

@@ -1,0 +1,31 @@
+PASS Play mode active
+PASS 33 imported sound cues loaded
+PASS Every cue references imported audio
+PASS Four valid HEIST humanoid variants
+PASS All HEIST materials use URP shaders
+PASS MuzzleFlash shaders supported
+PASS Impact shaders supported
+PASS Hit shaders supported
+PASS Character is first-person
+PASS Mouse wheel cannot leave first-person
+PASS Firing consumes one round
+PASS Gunshot audio plays
+PASS Muzzle FX starts on shot
+PASS Muzzle emits visible particles
+PASS Muzzle returns to pool
+PASS Reload timer starts
+PASS Reload fills magazine from inventory
+PASS Reload animates and restores gun pose
+PASS Spawned enemy uses imported animation controller
+PASS Damage triggers hit animation
+PASS Death animation and corpse loot coexist
+PASS Death holds final pose instead of looping
+PASS Vehicle camera takes control
+PASS Vehicle engine loops play while occupied
+PASS C selects camera step 2
+PASS C selects camera step 3
+PASS C cycles back to camera step 1
+PASS Exit restores first-person control
+PASS Exit restores camera to eye position
+PASS Inventory pause pauses one-shot audio
+COMPLETE

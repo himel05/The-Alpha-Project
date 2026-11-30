@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f8c9d0f3def4084901888877e6f4096, type: 3}
+  m_Name: AllyNpcSettings
+  m_EditorClassIdentifier: Assembly-CSharp::AlphaProject.AllyNpcSettings
+  questGiverCharacter: {fileID: 3658700511882707566, guid: 62f78c9c32dbe044ea0dc400c2e37414, type: 3}
+  questGiverNameKorean: "\uC815\uCC29\uC9C0 \uAD00\uB9AC\uC778"
+  questGiverNameEnglish: Settlement Keeper
+  questGiverAnchor: main house
+  questGiverDoor: Wall With Door
+  questGiverDoorDistance: 2.5
+  questGiverOffset: {x: 0, y: 0, z: 0}
+  questIntroLinesKorean:
+  - "\uC5B4\uC11C\uC640, \uBCF4\uC2A4\uD55C\uD14C \uB4E4\uC5C8\uC5B4. \uC774\uACF3\uC758 \uCC45\uC784\uC790\uB85C \uC784\uBA85\uB418\uC5C8\uB2E4\uACE0?"
+  - "\uC77C\uB2E8 \uC790\uC7AC\uAC00 \uBD80\uC871\uD574\uC11C \uC790\uC7AC\uBD80\uD130 \uAC00\uC838\uC640\uC57C \uD574. \uC774\uACF3\uC73C\uB85C \uAC00\uBA74 \uC790\uC7AC\uAC00 \uC788\uC744\uAC70\uC57C."
+  - "\uB2E4\uB9CC, \uAC15\uB3C4\uB4E4\uC774 \uC880 \uC788\uC744 \uC218 \uC788\uC5B4. \uC774\uAC78 \uAC00\uC838\uAC00."
+  questIntroLinesEnglish:
+  - "Welcome. The boss told me about you. So you're the one put in charge of this place?"
+  - "First things first, we're short on materials, so we need to bring some in. Head over there and you'll find what we need."
+  - "Fair warning though, there might be some bandits around. Here, take this."
+  rewardWeapon: Pistol
+  rewardPistolAmmo: 60
+  materialsArea: Exploration Map/03 Ruins
+  materialsAreaKorean: "\uD3D0\uD5C8 \uC9C0\uC5ED"
+  materialsAreaEnglish: the Ruins
+  requiredScrap: 10
+  companionCharacter: {fileID: 5154640065634820841, guid: ea9476d7d0a5df44b9e7228ebdec0a0c, type: 3}
+  companionAvatar: {fileID: 9000000, guid: 6b00d3c357b2cd944a22c7c98ae349f3, type: 3}
+  companionWeapon: {fileID: 1117582899397640, guid: 689946d975a0e55449b1e7ae41933e73, type: 3}
+  companionNameKorean: "SWAT \uB300\uC6D0"
+  companionNameEnglish: SWAT Officer
+  companionAnchor: out side house
+  companionOffset: {x: 0, y: 0, z: 0}
+  companionRange: 38
+  companionDamage: 18
+  companionFireInterval: 0.22

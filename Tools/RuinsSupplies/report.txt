@@ -1,0 +1,124 @@
+2026-11-29T22:07:28 place
+Backup: Backups/RuinsSupplies_20261129-220727
+Placed 37, failed 0, removed from main settlement 0
+03 Ruins: 22 pickups, scrap 14 (28 total), wood 8 (24 total), other 0
+06 Small Ruined District: 15 pickups, scrap 5 (38 total), wood 5 (35 total), other 5
+
+Ground check (collider bottom - ground):
+  ok  Ruins Wood 01 gap 0.02 active True
+  ok  Ruins Scrap 01 gap 0.02 active True
+  ok  Ruins Scrap 02 gap 0.02 active True
+  ok  Ruins Wood 02 gap 0.02 active True
+  ok  Ruins Scrap 03 gap 0.02 active True
+  ok  Ruins Scrap 04 gap 0.02 active True
+  ok  Ruins Wood 03 gap 0.02 active True
+  ok  Ruins Scrap 05 gap 0.02 active True
+  ok  Ruins Scrap 06 gap 0.02 active True
+  ok  Ruins Wood 04 gap 0.02 active True
+  ok  Ruins Scrap 07 gap 0.02 active True
+  ok  Ruins Wood 05 gap 0.02 active True
+  ok  Ruins Scrap 08 gap 0.02 active True
+  ok  Ruins Scrap 09 gap 0.02 active True
+  ok  Ruins Wood 06 gap 0.02 active True
+  ok  Ruins Scrap 10 gap 0.02 active True
+  ok  Ruins Scrap 11 gap 0.02 active True
+  ok  Ruins Wood 07 gap 0.02 active True
+  ok  Ruins Scrap 12 gap 0.02 active True
+  ok  Ruins Scrap 13 gap 0.02 active True
+  ok  Ruins Wood 08 gap 0.02 active True
+  ok  Ruins Scrap 14 gap 0.02 active True
+Bad: 0
+
+03 Ruins bounds centre (144.0, 2.5, 560.0) size (42.8, 5.0, 38.0)
+Ruins Wood 01 (Wood x3, respawn 600s) at (118.8, 0.0, 539.3) on Ruins Wood 01
+Ruins Scrap 01 (Scrap x2, respawn 600s) at (147.5, 0.1, 574.0) on Ruins Scrap 01
+Ruins Scrap 02 (Scrap x2, respawn 600s) at (139.3, 0.1, 565.1) on Ruin Courtyard
+Ruins Wood 02 (Wood x3, respawn 600s) at (150.4, 0.0, 581.5) on Ruins Wood 02
+Ruins Scrap 03 (Scrap x2, respawn 600s) at (136.4, 0.0, 539.9) on Ruins Scrap 03
+Ruins Scrap 04 (Scrap x2, respawn 600s) at (146.4, 0.1, 545.3) on Ruins Scrap 04
+Ruins Wood 03 (Wood x3, respawn 600s) at (152.2, 0.1, 544.7) on Ruins Wood 03
+Ruins Scrap 05 (Scrap x2, respawn 600s) at (121.5, 0.1, 558.2) on Foundations and Broken Floor Slabs
+Ruins Scrap 06 (Scrap x2, respawn 600s) at (123.6, 0.1, 576.2) on Ruins Scrap 06
+Ruins Wood 04 (Wood x3, respawn 600s) at (132.2, 0.1, 578.5) on Ruins Wood 04
+Ruins Scrap 07 (Scrap x2, respawn 600s) at (147.3, 0.1, 557.5) on Ruins Scrap 07
+Ruins Wood 05 (Wood x3, respawn 600s) at (142.3, 0.1, 570.8) on Ruins Wood 05
+Ruins Scrap 08 (Scrap x2, respawn 600s) at (131.6, 0.1, 542.4) on Ruin Courtyard
+Ruins Scrap 09 (Scrap x2, respawn 600s) at (148.0, 0.1, 570.3) on Ruins Scrap 09
+Ruins Wood 06 (Wood x3, respawn 600s) at (144.3, 0.1, 562.9) on Ruins Wood 06
+Ruins Scrap 10 (Scrap x2, respawn 600s) at (143.9, 0.1, 552.0) on Ruins Scrap 10
+Ruins Scrap 11 (Scrap x2, respawn 600s) at (124.4, 0.1, 545.5) on Ruin Courtyard
+Ruins Wood 07 (Wood x3, respawn 600s) at (154.3, 0.0, 536.6) on Ruins Wood 07
+Ruins Scrap 12 (Scrap x2, respawn 600s) at (120.9, 0.0, 581.0) on Ruins Scrap 12
+Ruins Scrap 13 (Scrap x2, respawn 600s) at (157.3, 0.0, 538.9) on Ruins Scrap 13
+Ruins Wood 08 (Wood x3, respawn 600s) at (160.9, 0.1, 577.9) on Ruins Wood 08
+Ruins Scrap 14 (Scrap x2, respawn 600s) at (147.6, 0.1, 565.4) on Ruin Courtyard
+Storehouse Medical Kit (Medkit x1, respawn 0s) at (251.3, 0.0, 671.5) on Storehouse Medical Kit
+Workshop Woods 03 (Wood x5, respawn 600s) at (226.3, 0.0, 617.5) on Workshop Woods 03
+Shop Bandage (Bandage x1, respawn 0s) at (234.3, 0.0, 583.5) on Shop Bandage
+Two Storey Bandage (Bandage x1, respawn 0s) at (270.3, 0.0, 614.5) on Two Storey Bandage
+Shop Scrap 01 (Scrap x5, respawn 600s) at (241.3, 0.0, 578.5) on Shop Scrap 01
+Workshop Scrap 03 (Scrap x10, respawn 600s) at (221.3, 0.0, 610.5) on Workshop Scrap 03
+Two Storey Woods 02 (Wood x10, respawn 600s) at (273.3, 0.0, 621.5) on Two Storey Woods 02
+Storehouse Scrap 01 (Scrap x5, respawn 600s) at (260.3, 0.0, 671.5) on Storehouse Scrap 01
+Shop Medical Kit (Medkit x1, respawn 0s) at (235.3, 0.0, 578.5) on Shop Medical Kit
+Workshop Bandage (Bandage x1, respawn 0s) at (229.3, 0.0, 610.5) on Workshop Bandage
+Storehouse Woods 03 (Wood x5, respawn 600s) at (251.3, 0.0, 676.5) on Storehouse Woods 03
+Shop Woods 03 (Wood x5, respawn 600s) at (238.3, 0.0, 583.5) on Shop Woods 03
+Two Storey Scrap 03 (Scrap x10, respawn 600s) at (277.3, 0.0, 621.5) on Two Storey Scrap 03
+Storehouse Woods 02 (Wood x10, respawn 600s) at (256.3, 0.0, 676.5) on Storehouse Woods 02
+Two Storey Scrap 02 (Scrap x8, respawn 600s) at (276.3, 0.0, 614.5) on basic test map
+
+Diagnosis: InventoryPickup count per scene file (oldest first)
+11-16 21:38:37  pickups   0  root no   Backups\TerrainStyle-20261116-214803\ExplorationBlockout.unity
+11-16 21:38:37  pickups   0  root no   Backups\TerrainStyle-Before-20261116\Assets\Scenes\ExplorationBlockout.unity
+11-16 21:48:10  pickups   0  root no   Backups\TerrainStyle-20261116-214923\ExplorationBlockout.unity
+11-16 21:48:10  pickups   0  root no   Backups\TerrainStyle-20261116-214945\ExplorationBlockout.unity
+11-16 21:48:10  pickups   0  root no   Backups\TerrainStyle-20261116-220210\ExplorationBlockout.unity
+11-16 21:48:10  pickups   0  root no   Backups\Landforms-20261116-220203\Assets\Scenes\ExplorationBlockout.unity
+11-17 22:11:14  pickups   0  root no   Backups\ExplorationBlockout.before-three-road-junction.unity
+11-17 23:07:55  pickups   0  root no   Backups\ExplorationBlockout.before-area-roads.unity
+11-20 19:18:57  pickups   0  root no   Backups\ExplorationBlockout.before-hound-v2-controls.unity
+11-20 22:28:01  pickups   0  root no   Backups\ExplorationBlockout.before-hound-v3.unity
+11-21 20:55:10  pickups   0  root no   Backups\ExplorationBlockout.before-hound-garage-20261122.unity
+11-22 16:39:50  pickups   0  root no   Backups\ExplorationBlockout.before-hound-v4-20261123.unity
+11-22 16:39:50  pickups   0  root no   Backups\ExplorationBlockout.before-lift-replacement-20261122.unity
+11-22 16:39:50  pickups   0  root no   Backups\garage-before-ramp-fix-20261122\ExplorationBlockout.unity
+11-23 22:19:31  pickups   0  root no   Backups\ExplorationBlockout.before-building-mode-20261123.unity
+11-23 22:47:39  pickups   0  root no   Backups\ExplorationBlockout.before-garage-options-20261124.unity
+11-24 13:39:51  pickups   0  root no   Backups\ExplorationBlockout.before-imported-player-20261124-142001.unity
+11-24 13:39:51  pickups   0  root no   Backups\ExplorationBlockout.saved-before-garage-options-20261124.unity
+11-24 14:20:03  pickups   4  root yes  Backups\ExplorationBlockout.before-low-poly-20261124-142032.unity
+11-24 14:20:33  pickups   4  root yes  Backups\ExplorationBlockout.before-imported-player-20261124-142745.unity
+11-24 14:27:46  pickups   4  root yes  Backups\ExplorationBlockout.before-low-poly-20261124-142758.unity
+11-24 14:27:59  pickups   4  root yes  Backups\ExplorationBlockout.before-clear-environment-2026-11-24T10-40-30-031Z.unity
+11-24 19:40:30  pickups   4  root yes  Backups\ExplorationBlockout.before-gun-orientation-20261124-205256.unity
+11-24 22:22:00  pickups   4  root yes  Backups\ExplorationBlockout.before-imported-player-20261125-115354.unity
+11-25 12:00:30  pickups   5  root yes  Backups\ExplorationBlockout.before-imported-player-20261125-120137.unity
+11-25 12:01:38  pickups   5  root yes  Backups\ExplorationBlockout.before-imported-player-20261125-123024.unity
+11-25 14:46:07  pickups   5  root yes  Backups\ExplorationBlockout-before-roadside-buildings-20261125-144608.unity
+11-25 14:47:53  pickups   5  root yes  Backups\ExplorationBlockout-before-ruins-20261125-145645.unity
+11-25 17:03:44  pickups   5  root yes  Backups\WastelandVillage-20261125-170344\ExplorationBlockout.unity
+11-25 17:23:35  pickups   5  root yes  Backups\DenseVillageRoads-20261125-172335\ExplorationBlockout.unity
+11-26 17:11:44  pickups   5  root yes  Backups\ExplorationBlockout-before-player-scale.unity
+11-28 23:19:16  pickups  31  root yes  Backups\NearFutureBuildings_2026-11-28\ExplorationBlockout.unity
+11-28 23:44:58  pickups  31  root yes  Backups\NearFutureBuildings_20261128-234459\ExplorationBlockout.unity
+11-28 23:45:17  pickups  31  root yes  Backups\NearFutureBuildings_20261129-005321\ExplorationBlockout.unity
+11-29 00:53:23  pickups  31  root yes  Backups\ForestCamps_20261129-183038\ExplorationBlockout.unity
+11-29 00:53:23  pickups  31  root yes  Backups\NearFutureBuildings_20261129-005739\ExplorationBlockout.unity
+11-29 18:33:22  pickups  31  root yes  Backups\SettlementIntro_2026-11-29\ExplorationBlockout.unity
+11-29 18:36:39  pickups  31  root yes  Backups\ForestCamps_20261129-183640\ExplorationBlockout.unity
+11-29 18:39:05  pickups  31  root yes  Backups\ForestCamps_20261129-183905\ExplorationBlockout.unity
+11-29 18:43:03  pickups  31  root yes  Backups\ForestCamps_20261129-184304\ExplorationBlockout.unity
+11-29 18:53:15  pickups   0  root no   Backups\RoadDressing_20261129-185315\ExplorationBlockout.unity
+11-29 18:53:20  pickups   0  root no   Backups\RoadDressing_20261129-185453\ExplorationBlockout.unity
+11-29 18:54:54  pickups   0  root no   Backups\RoadDressing_20261129-185542\ExplorationBlockout.unity
+11-29 18:55:43  pickups   0  root no   Backups\RoadDressing_20261129-185717\ExplorationBlockout.unity
+11-29 19:44:50  pickups   0  root no   Backups\ForestCamps_20261129-194452\ExplorationBlockout.unity
+11-29 19:51:04  pickups   0  root no   Backups\ForestCamps_20261129-195105\ExplorationBlockout.unity
+11-29 20:13:49  pickups   0  root no   Backups\ForestCamps_20261129-201351\ExplorationBlockout.unity
+11-29 20:14:02  pickups   0  root no   Backups\NearFutureBuildings_20261129-201402\ExplorationBlockout.unity
+11-29 20:14:03  pickups   0  root no   Backups\NearFutureBuildings_20261129-202521\ExplorationBlockout.unity
+11-29 20:25:22  pickups   0  root no   Backups\RoadDressing_20261129-202544\ExplorationBlockout.unity
+11-29 20:28:22  pickups   0  root no   Backups\RoadDressing_20261129-202823\ExplorationBlockout.unity
+11-29 20:28:24  pickups   0  root no   Backups\RuinsSupplies_20261129-220727\ExplorationBlockout.unity
+11-29 22:07:28  pickups  37  root yes  Assets/Scenes/ExplorationBlockout.unity

@@ -1,0 +1,8 @@
+Final dense village road layout
+Backup: Backups/DenseVillageRoads-20261125-172335
+PASS: 1680 T/X/acute crossing probes have exactly one surface and no holes.
+Main routes 10–14 m; village streets 5–8 m; courtyard lanes 4.2–4.5 m. Existing materials retained.
+Northern entry adjusted around houses; final added streets=12; sidewalk modules=1921
+Collision samples=8772; missing=0; overlapping surfaces=0; buildings preserved=57
+PASS: all 12 added streets connect to the existing road network.
+PASS: connected road surfaces, finite mesh coordinates, building transforms preserved.

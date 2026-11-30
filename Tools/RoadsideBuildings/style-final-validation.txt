@@ -1,0 +1,6 @@
+Final wasteland village validation
+PASS: 41 permanent houses and 16 ruined buildings preserved.
+PASS: 3 reference markers retained with rendering and collision disabled.
+PASS: imported road mesh rebuilt with finite positions/UVs; 125 road collider raycasts passed.
+PASS: all added street assets use supported materials.
+PASS: scene and material assets saved.

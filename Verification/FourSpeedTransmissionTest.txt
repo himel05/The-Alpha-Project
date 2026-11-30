@@ -1,0 +1,27 @@
+PASS Play mode active
+PASS Starts in first gear at idle
+PASS First upshift at approximately 24 km/h
+PASS Clutch reduces torque during shift
+PASS Shift settles with lower RPM
+PASS Boundary oscillation does not hunt between gears
+PASS Upshifts to third at approximately 43 km/h
+PASS Upshifts to fourth at approximately 65 km/h
+PASS No fifth gear and RPM bounded at overspeed
+PASS Deceleration downshifts fourth to third
+PASS Deceleration downshifts third to second
+PASS Deceleration downshifts second to first
+PASS Reverse remains a separate gear
+PASS Forward restart returns to first
+PASS Paused gearbox does not advance
+PASS Shift speeds track configured maximum speed
+PASS First gear applies launch torque to rear wheels only
+PASS Fourth gear actually changes wheel torque
+PASS Existing forward speed cap preserved
+PASS Reverse input brakes before changing direction
+PASS Reverse drives rear wheels backward
+PASS Handbrake still overrides engine torque
+PASS Vehicle sound multiplier reduced to 45 percent
+PASS Existing imported engine loops still play
+PASS Engine loop levels respect reduced vehicle volume
+PASS Engine loops fade out when unoccupied
+COMPLETE

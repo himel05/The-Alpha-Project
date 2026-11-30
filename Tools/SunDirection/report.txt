@@ -1,0 +1,12 @@
+2026-11-29T23:42:53
+Active scene: Assets/Scenes/ExplorationBlockout.unity
+RenderSettings.sun: Sun
+Directional: Sun euler=(42.00, 325.00, 0.00) intensity=1.65 shadows=Soft mode=Realtime active=True
+Skybox: Dusty afternoon sky shader=Skybox/Procedural
+Ambient mode: Trilight intensity=1
+Reflection mode: Skybox
+Fog: True Linear 180-1450
+Lightmaps in scene: 0
+Lighting settings: (none)
+Render pipeline: PC_RPAsset (quality: PC)
+Reflection probes: 0 (baked: 0)

@@ -1,0 +1,26 @@
+Permanent ruined buildings using existing district mesh/material assets
+Backup: Backups/ExplorationBlockout-before-ruins-20261125-145645.unity
+Ruin 01 - Ruined Corner Shop | Exploration Area | (142.00, 2.28, 756.00) | size=(15.70, 4.22, 13.01) | area=inside | road clearance=37.16m
+Ruin 02 - Collapsed Two Storey House | Exploration Area | (143.00, 4.07, 801.00) | size=(19.13, 7.80, 17.22) | area=inside | road clearance=17.26m
+Ruin 03 - Abandoned Workshop | Exploration Area | (266.00, 2.32, 775.00) | size=(15.75, 4.30, 16.59) | area=inside | road clearance=27.97m
+Ruin 04 - Ruined Northern Storehouse | Exploration Area | (270.00, 3.11, 810.00) | size=(11.29, 5.87, 20.23) | area=inside | road clearance=21.09m
+Ruin 05 - Ruined Corner Shop | Exploration Area | (57.00, 2.28, 772.00) | size=(15.70, 4.22, 13.01) | area=inside | road clearance=18.41m
+Ruin 06 - Collapsed Two Storey House | Main Junction | (524.95, 3.82, 749.78) | size=(24.07, 7.80, 24.52) | area=outside | road clearance=12.32m
+Ruin 07 - Abandoned Workshop | Main Junction | (593.47, 2.07, 701.18) | size=(22.30, 4.30, 22.50) | area=outside | road clearance=13.66m
+Ruin 08 - Ruined Northern Storehouse | Main Junction | (466.73, 2.86, 687.82) | size=(22.42, 5.87, 21.83) | area=outside | road clearance=13.86m
+Ruin 09 - Ruined Corner Shop | Main Junction | (316.19, 2.28, 579.62) | size=(19.15, 4.22, 20.09) | area=inside | road clearance=15.62m
+Ruin 10 - Collapsed Two Storey House | Gunner Settlement | (660.00, 5.55, 1835.00) | size=(18.16, 7.80, 19.95) | area=inside | road clearance=22.17m
+Ruin 11 - Abandoned Workshop | Gunner Settlement | (577.46, 3.62, 1875.27) | size=(19.46, 4.30, 18.82) | area=outside | road clearance=15.96m
+Ruin 12 - Ruined Northern Storehouse | Gunner Settlement | (505.27, 5.09, 1859.64) | size=(22.03, 5.87, 15.09) | area=outside | road clearance=16.15m
+Ruin 13 - Ruined Corner Shop | Gunner Settlement | (522.65, 4.53, 1777.45) | size=(15.92, 4.22, 18.00) | area=outside | road clearance=17.49m
+Ruin 14 - Collapsed Two Storey House | Outside House Area | (-330.00, 25.82, -280.00) | size=(20.18, 7.80, 18.42) | area=inside | road clearance=115.75m
+Ruin 15 - Abandoned Workshop | Outside House Area | (-290.00, 24.07, -285.00) | size=(16.97, 4.30, 16.15) | area=inside | road clearance=115.40m
+Ruin 16 - Ruined Northern Storehouse | Outside House Area | (-258.00, 24.86, -280.00) | size=(20.81, 5.87, 12.38) | area=inside | road clearance=118.96m
+DISTRICT Exploration Area: 5
+DISTRICT Main Junction: 4
+DISTRICT Gunner Settlement: 4
+DISTRICT Outside House Area: 3
+REJECTED road or junction too close: 4
+REJECTED existing building or ruin: 4
+REJECTED slope or area platform edge: 1
+PASS: 16 ruins; area inside=10; outside=6; minimum conservative road clearance=12.32m; original transforms preserved; URP materials and mesh colliders present.

@@ -1,0 +1,2 @@
+Barricaded openings: boarded=0 steel-plated doors=0
+Backup: Backups/NearFutureBuildings_20261129-005739/ExplorationBlockout.unity

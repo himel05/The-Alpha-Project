@@ -1,0 +1,23 @@
+Ruined near-future houses (same cabins, collapsed)
+Backup: Backups/NearFutureBuildings_20261128-234459/ExplorationBlockout.unity
+PLACE Ruined NF House 01 (Cabin_01) | Exploration Area | (265.04, 4.41, 690.10) | size=(12.87, 8.95, 17.65) | road clearance=8.1m
+PLACE Ruined NF House 02 (Cabin_02) | Exploration Area | (351.91, 2.73, 810.09) | size=(17.60, 5.59, 11.03) | road clearance=25.3m
+PLACE Ruined NF House 03 (Cabin_03) | Exploration Area | (178.03, 4.58, 663.60) | size=(12.16, 9.28, 18.40) | road clearance=7.8m
+PLACE Ruined NF House 04 (Cabin_01) | Main Junction | (649.92, 6.13, 827.51) | size=(20.49, 12.37, 18.35) | road clearance=12.1m
+PLACE Ruined NF House 05 (Cabin_02) | Main Junction | (567.14, 2.71, 805.56) | size=(18.36, 5.54, 13.37) | road clearance=14.8m
+PLACE Ruined NF House 06 (Cabin_03) | Main Junction | (354.15, 3.30, 516.25) | size=(21.27, 6.72, 18.91) | road clearance=11.6m
+PLACE Ruined NF House 07 (Cabin_01) | Gunner Settlement | (593.37, 8.59, 1803.19) | size=(13.78, 14.31, 18.41) | road clearance=15.3m
+PLACE Ruined NF House 08 (Cabin_02) | Gunner Settlement | (432.21, 5.33, 1834.49) | size=(13.32, 5.42, 17.91) | road clearance=15.8m
+PLACE Ruined NF House 09 (Cabin_03) | Gunner Settlement | (444.52, 7.75, 1772.15) | size=(18.14, 9.28, 11.86) | road clearance=15.8m
+PLACE Ruined NF House 10 (Cabin_01) | Outside House Area | (-295.02, 19.58, -388.10) | size=(14.62, 9.04, 18.74) | road clearance=18.5m
+PLACE Ruined NF House 11 (Cabin_02) | Outside House Area | (-220.22, 16.47, -380.09) | size=(9.22, 5.56, 16.97) | road clearance=24.0m
+PLACE Ruined NF House 12 (Cabin_03) | Outside House Area | (-42.57, 24.22, -367.17) | size=(19.85, 9.28, 21.17) | road clearance=11.6m
+DISTRICT Exploration Area: 3
+DISTRICT Main Junction: 3
+DISTRICT Gunner Settlement: 3
+DISTRICT Outside House Area: 3
+REJECTED road or junction too close: 9
+REJECTED existing building or ruin: 18
+REJECTED tree in footprint: 1
+REJECTED slope or area platform edge: 3
+TOTAL 12 ruined near-future houses

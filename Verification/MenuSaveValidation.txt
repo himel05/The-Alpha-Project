@@ -1,0 +1,5 @@
+PASS: Boot opens the main menu
+PASS: Main menu freezes gameplay
+PASS: Hound preview contains geometry only, with no gameplay scripts
+PASS: New game reloads into gameplay
+PASS: Dedicated menu camera and Hound model coordinates stay fixed after moving and rotating the gameplay vehicle; equipped armor appears in the preview.

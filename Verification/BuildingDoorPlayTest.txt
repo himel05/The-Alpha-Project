@@ -1,0 +1,6 @@
+sliding E toggled=True
+sliding travel=(0.00, 0.00, 0.96)
+garage E toggled=True
+garage panel travel=(1.42, 1.24, 0.00)
+frame=Center: (1379.18, 11.83, 1383.18), Extents: (3.05, 1.49, 2.90) open panel=Center: (1378.97, 13.08, 1383.53), Extents: (2.63, 0.09, 2.33)
+PASS

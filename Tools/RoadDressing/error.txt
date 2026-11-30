@@ -1,0 +1,9 @@
+2026-11-29T20:25:45 sidewalk-skirts
+UnityEngine.MissingComponentException: There is no 'MeshFilter' attached to the "Sidewalk side walls" game object, but a script is trying to access it.
+You probably need to add a MeshFilter to the game object "Sidewalk side walls". Or your script needs to check if the component is attached before using it.
+  at UnityEngine.Object+MarshalledUnityObject.TryThrowEditorNullExceptionObject (UnityEngine.Object unityObj, System.String parameterName) [0x000b4] in <6a3be24f609f4c7e856c987d6a26bd21>:0 
+  at UnityEngine.Bindings.ThrowHelper.ThrowNullReferenceException (System.Object obj) [0x0000a] in <6a3be24f609f4c7e856c987d6a26bd21>:0 
+  at UnityEngine.MeshFilter.set_sharedMesh (UnityEngine.Mesh value) [0x00006] in <6a3be24f609f4c7e856c987d6a26bd21>:0 
+  at AlphaProject.Editor.RoadDressing.SidewalkSkirts () [0x006d0] in C:\Users\user\Desktop\personal work\Game Idea\Alpha project\Alpha Project\Assets\Editor\RoadDressing.cs:757 
+  at AlphaProject.Editor.RoadDressing.Run (System.String command) [0x0010c] in C:\Users\user\Desktop\personal work\Game Idea\Alpha project\Alpha Project\Assets\Editor\RoadDressing.cs:128 
+  at AlphaProject.Editor.RoadDressing.Process () [0x000f9] in C:\Users\user\Desktop\personal work\Game Idea\Alpha project\Alpha Project\Assets\Editor\RoadDressing.cs:106 

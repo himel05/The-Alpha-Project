@@ -1,0 +1,3 @@
+Fix floating kit parts
+Backup: Backups/NearFutureBuildings_20261129-202521/ExplorationBlockout.unity
+Rooftop units seated=53 unsupported pieces dropped=24 columns broken=48

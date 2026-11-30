@@ -1,0 +1,25 @@
+using AlphaProject;
+using System.IO;
+using System.Reflection;
+var menu = GameMenu.Instance;
+if (!menu.HasSession) throw new Exception("Run VerifyMenusAndSaves first.");
+menu.ResumeGame();
+menu.PauseGame();
+var seat = Object.FindAnyObjectByType<HoundV2DriverSeat>();
+seat.RestoreDriving(true);
+if (!menu.SaveGame()) throw new Exception("Driving save failed.");
+menu.LoadGame();
+await Wait.Until(() => GameMenu.Instance != null && GameMenu.Instance != menu && GameMenu.Instance.HasSession, timeoutMs: 60000);
+menu = GameMenu.Instance;
+menu.PauseGame();
+seat = Object.FindAnyObjectByType<HoundV2DriverSeat>();
+var player = Object.FindAnyObjectByType<FirstPersonController>();
+if (!seat.IsDriving || !player.IsInVehicle || player.enabled) throw new Exception("Driving mode was not restored.");
+var flags = BindingFlags.NonPublic | BindingFlags.Instance;
+typeof(GameMenu).GetMethod("OpenOptions", flags).Invoke(menu, null);
+if (menu.CurrentScreen != GameMenu.ScreenState.Options || Time.timeScale != 0)
+    throw new Exception("Options failed to preserve pause.");
+typeof(GameMenu).GetMethod("CloseOptions", flags).Invoke(menu, null);
+if (menu.CurrentScreen != GameMenu.ScreenState.Pause) throw new Exception("Options did not return to pause.");
+File.AppendAllText("Verification/MenuSaveValidation.txt", "\nPASS: Driving state, disabled player controller and options/pause navigation restore.\n");
+return "PASS: Driving save/load and options navigation";

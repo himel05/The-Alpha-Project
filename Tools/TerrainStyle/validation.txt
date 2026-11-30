@@ -1,0 +1,15 @@
+Post-apocalyptic terrain surface report
+Scene: Assets/Scenes/ExplorationBlockout.unity
+Backup: Backups/TerrainStyle-20261116-220210
+Bounds: Center: (500.00, 300.00, 700.00), Extents: (1500.00, 300.00, 1500.00); city centre XZ: 500, 700
+Terrain_(-1000.00, 0.00, -800.00) | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=57E9AD1D1D546A6E9DD8E7B01CEA49B119346059F4E287A0C9944C0458591FF7 | mean sand/earth/moss/concrete=0.646/0.333/0.012/0.009
+Terrain_(-1000.00, 0.00, 200.00) | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=A81D6754B1739BC875D28158B510D6DD6BD7B7FCAC3620A0B0B97BF4616CE55E | mean sand/earth/moss/concrete=0.520/0.284/0.121/0.075
+Terrain_(-1000.00, 0.00, 1200.00) | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=18D19704860C5C6E93725976A0FB01947A9866C5622DCD2AE7DB857472FD3CBB | mean sand/earth/moss/concrete=0.584/0.391/0.014/0.010
+Terrain_(0.00, 0.00, -800.00) | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=5FE18478F11F7801B277CD62477ADE162E2A32B100D62637F19A12FF8B6EAD07 | mean sand/earth/moss/concrete=0.524/0.283/0.118/0.075
+basic test map | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=BF3B57DC77AB2917DC825364EF0E28A244EA4430F6158547F4262639F57CB27B | mean sand/earth/moss/concrete=0.026/0.145/0.473/0.356
+Terrain_(0.00, 0.00, 1200.00) | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=8ADBD58E8BDD96659AB2C9E9B0CBEC2611788FBC41EBD87C9AFCF6D972916CF8 | mean sand/earth/moss/concrete=0.527/0.292/0.111/0.070
+Terrain_(1000.00, 0.00, -800.00) | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=8061034D4D18F19B0AD31821DB5D0C6AEA6F732498DF3954C90899F8BA96ED5B | mean sand/earth/moss/concrete=0.652/0.325/0.014/0.010
+Terrain_(1000.00, 0.00, 200.00) | size=(1000.00, 600.00, 1000.00) | alpha=512x512 | heights unchanged=9DC44956F1F6B2A9450D80BC2C067250225EAB8C56E0D1B0BB4337F3390E5B24 | mean sand/earth/moss/concrete=0.541/0.288/0.104/0.067
+Maximum stored weight sum error: 0.003921747
+Maximum shared edge channel error: 0
+PASS: 4 layers, finite normalized weights, continuous shared masks, unchanged heights.

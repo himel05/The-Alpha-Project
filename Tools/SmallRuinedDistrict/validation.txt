@@ -1,0 +1,9 @@
+Small ruined district — existing Exploration Map site
+Scene backup: Backups/SmallRuinedDistrict-20261116-222224.unity
+Existing structure anchor: (144.00, 0.00, 522.00)
+Added buildings: 4 (1–2 storeys, maximum wall height 7.8 m)
+District including existing structures: (91.25, 7.90, 140.55)
+Clear walking corridor: 150 capsule samples along main street
+New mesh renderers: 23
+New colliders: 15
+PASS: original heights, structure placement and player position preserved; road corridor clear.

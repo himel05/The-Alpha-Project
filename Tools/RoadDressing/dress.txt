@@ -1,0 +1,89 @@
+Checkpoint on spline 0 at (528, 0, 688)
+Spline 0 (627m): 42 props
+Checkpoint on spline 1 at (426, 18, 1455)
+Spline 1 (964m): 69 props
+Checkpoint on spline 2 at (1438, 12, 1467)
+Spline 2 (1931m): 124 props
+Checkpoint on spline 3 at (33, 11, -56)
+Spline 3 (3687m): 255 props
+Checkpoint on spline 5 at (-364, 0, 1802)
+Spline 5 (1545m): 116 props
+Checkpoint on spline 6 at (414, 0, 919)
+Spline 6 (748m): 60 props
+Checkpoint on spline 7 at (712, 5, -218)
+Spline 7 (2433m): 174 props
+Spline 8 (109m): 8 props
+Spline 9 (55m): 2 props
+Spline 10 (61m): 1 props
+Spline 12 (363m): 18 props
+Spline 13 (59m): 4 props
+Spline 14 (292m): 17 props
+Checkpoint on spline 15 at (373, 0, 744)
+Spline 15 (490m): 35 props
+Spline 16 (138m): 10 props
+Spline 17 (144m): 8 props
+Checkpoint on spline 18 at (1588, 0, -84)
+Spline 18 (668m): 43 props
+Spline 19 (96m): 8 props
+Checkpoint on spline 20 at (1807, 7, -227)
+Spline 20 (815m): 58 props
+Spline 21 (145m): 9 props
+Spline 22 (145m): 8 props
+Spline 23 (163m): 13 props
+Spline 24 (175m): 11 props
+Spline 25 (191m): 13 props
+Spline 26 (110m): 6 props
+Spline 27 (110m): 3 props
+Spline 28 (110m): 9 props
+Spline 29 (85m): 5 props
+Spline 30 (85m): 5 props
+Spline 31 (142m): 8 props
+Spline 32 (113m): 6 props
+Spline 33 (112m): 8 props
+Spline 34 (183m): 14 props
+Spline 35 (200m): 11 props
+Spline 36 (190m): 16 props
+Spline 37 (139m): 10 props
+Barrier: 18
+Block: 71
+Bush: 241
+Canister: 121
+Car: 70
+Cone: 189
+Fence: 8
+FuseBox: 63
+Hydrant: 23
+Lamp: 60
+Pole: 220
+Shield: 7
+Sign: 116
+Rejected placements: 236 (road=129, object:09 Wasteland Village Details=8, object:13 Road Dressing=59, slope=5, ground=17, tree=1, object:10 Exploration Town (Near-Future)=14, collider=2, object:08 Roadside Ruined Buildings=1)
+scale 0.94 native=(2.47, 9.57, 0.77) Assets/LowpolyStreetPack/Prefabs/StreetProps/Powerpoles/Powerpole_B_A.prefab
+scale 0.85 native=(2.47, 10.53, 0.77) Assets/LowpolyStreetPack/Prefabs/StreetProps/Powerpoles/Powerpole_A_A.prefab
+scale 0.89 native=(0.09, 3.03, 0.85) Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_F.prefab
+scale 0.89 native=(0.09, 3.03, 0.85) Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_B.prefab
+scale 0.89 native=(0.09, 3.03, 0.98) Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_D.prefab
+scale 0.96 native=(0.62, 0.73, 0.60) Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadCone_A.prefab
+scale 1.00 native=(0.20, 0.50, 0.38) Assets/ithappy/Apocalypse_Free/Prefabs/Props/Fuel_Canister.prefab
+scale 0.70 native=(1.92, 1.32, 2.44) Assets/LowpolyStreetPack/Prefabs/Foliage/Bushes/Bush_C.prefab
+scale 0.89 native=(0.63, 1.07, 1.50) Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_A.prefab
+scale 0.77 native=(0.68, 1.82, 0.85) Assets/LowpolyStreetPack/Prefabs/StreetProps/FuseBox/FuseBox.prefab
+scale 0.64 native=(1.57, 1.52, 1.98) Assets/LowpolyStreetPack/Prefabs/Foliage/Bushes/Bush_D.prefab
+scale 0.67 native=(0.48, 1.04, 0.46) Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadCone_B.prefab
+scale 1.06 native=(1.17, 0.90, 0.97) Assets/LowpolyStreetPack/Prefabs/Foliage/Bushes/Bush_A.prefab
+scale 0.93 native=(2.02, 1.53, 4.97) Assets/Awbmecreations/Mobile Optimize-Free Low Poly Cars/Prefabs/Classic Car_9.prefab
+scale 0.78 native=(2.70, 2.25, 5.87) Assets/ithappy/Apocalypse_Free/Prefabs/Props/Apocalypse_Car_01.prefab
+scale 0.91 native=(2.50, 1.21, 0.47) Assets/ithappy/Apocalypse_Free/Prefabs/Environment/Road_Barrier_01.prefab
+scale 1.42 native=(3.55, 1.41, 1.58) Assets/ithappy/Apocalypse_Free/Prefabs/Props/Concrete_Fence.prefab
+scale 0.89 native=(0.09, 3.03, 0.98) Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_C.prefab
+scale 1.15 native=(0.69, 0.83, 1.41) Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_D.prefab
+scale 1.15 native=(0.69, 0.83, 1.41) Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_C.prefab
+scale 1.18 native=(0.78, 1.44, 0.16) Assets/ithappy/Apocalypse_Free/Prefabs/Props/Signs_Shield.prefab
+scale 0.89 native=(0.09, 3.03, 0.70) Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_E.prefab
+scale 0.89 native=(0.09, 3.03, 0.98) Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_A.prefab
+scale 0.86 native=(1.07, 1.10, 1.72) Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_B.prefab
+scale 0.91 native=(2.29, 1.92, 5.04) Assets/Awbmecreations/Mobile Optimize-Free Low Poly Cars/Prefabs/N Van_10.prefab
+scale 1.34 native=(0.96, 4.84, 0.60) Assets/LowpolyStreetPack/Prefabs/StreetProps/TraficLights/LampPost_A.prefab
+scale 0.96 native=(3.66, 6.80, 0.69) Assets/LowpolyStreetPack/Prefabs/StreetProps/TraficLights/LampPost_B.prefab
+scale 0.90 native=(0.52, 0.95, 0.57) Assets/LowpolyStreetPack/Prefabs/StreetProps/Hidrant/Hidrant.prefab
+Backup: Backups/RoadDressing_20261129-185717/ExplorationBlockout.unity

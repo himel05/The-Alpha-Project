@@ -1,0 +1,91 @@
+Network Spline pos=(642.46, 0.40, 868.17) rot=(0.00, 0.00, 0.00) scale=(1.00, 1.00, 1.00)
+DAMAGE MAT Assets/Environment/SmallRuinedDistrict/Materials/Broken Asphalt Overlay.mat shader=Universal Render Pipeline/Lit surface=1 queue=3000 alphaClip=0 color=RGBA(1.000, 1.000, 1.000, 1.000) tex=Assets/Environment/SmallRuinedDistrict/Textures/BrokenAsphaltPatch.png alphaIsTransparency=True hasAlpha=True
+DAMAGE MAT Assets/Environment/SmallRuinedDistrict/Materials/AsphaltCrackLong Overlay.mat shader=Universal Render Pipeline/Lit surface=1 queue=3000 alphaClip=0 color=RGBA(1.000, 1.000, 1.000, 1.000) tex=Assets/Environment/SmallRuinedDistrict/Textures/AsphaltCrackLong.png alphaIsTransparency=True hasAlpha=True
+DAMAGE MAT Assets/Environment/SmallRuinedDistrict/Materials/AsphaltCrackBranch Overlay.mat shader=Universal Render Pipeline/Lit surface=1 queue=3000 alphaClip=0 color=RGBA(1.000, 1.000, 1.000, 1.000) tex=Assets/Environment/SmallRuinedDistrict/Textures/AsphaltCrackBranch.png alphaIsTransparency=True hasAlpha=True
+DAMAGE MAT Assets/Environment/SmallRuinedDistrict/Materials/AsphaltCrackWeb Overlay.mat shader=Universal Render Pipeline/Lit surface=1 queue=3000 alphaClip=0 color=RGBA(1.000, 1.000, 1.000, 1.000) tex=Assets/Environment/SmallRuinedDistrict/Textures/AsphaltCrackWeb.png alphaIsTransparency=True hasAlpha=True
+Generated damage object present: True
+SPLINE 0 len=627 width=12 start=(646, 0, 892) end=(201, 0, 484)
+SPLINE 1 len=964 width=12 start=(646, 1, 892) end=(398, 3, 1796)
+SPLINE 2 len=1931 width=14 start=(2037, 0, 2175) end=(647, 0, 892)
+SPLINE 3 len=3687 width=12 start=(96, 0, 1768) end=(-1123, 0, 420)
+SPLINE 4 len=0 width=12 start=(647, 0, 892) end=(647, 0, 892)
+SPLINE 5 len=1545 width=10 start=(612, 1, 1840) end=(-531, 2, 1774)
+SPLINE 6 len=748 width=10 start=(-18, 0, 834) end=(610, 6, 1136)
+SPLINE 7 len=2433 width=12 start=(495, 0, 656) end=(1832, 9, 231)
+SPLINE 8 len=109 width=6.5 start=(92, 0, 484) end=(201, 0, 484)
+SPLINE 9 len=55 width=5.5 start=(145, 0, 484) end=(145, 0, 539)
+SPLINE 10 len=61 width=5.5 start=(145, 0, 511) end=(109, 0, 484)
+SPLINE 11 len=23 width=5 start=(145, 0, 519) end=(168, 0, 519)
+SPLINE 12 len=363 width=6.5 start=(92, 0, 484) end=(201, 0, 484)
+SPLINE 13 len=59 width=9 start=(92, 0, 484) end=(44, 0, 450)
+SPLINE 14 len=292 width=6.5 start=(90, 0, 611) end=(200, 0, 611)
+SPLINE 15 len=490 width=8 start=(200, 0, 702) end=(647, 0, 892)
+SPLINE 16 len=138 width=6.5 start=(90, 0, 702) end=(90, 0, 841)
+SPLINE 17 len=144 width=6.5 start=(200, 0, 702) end=(200, 0, 846)
+SPLINE 18 len=668 width=8 start=(1470, -1, -294) end=(1803, 7, 118)
+SPLINE 19 len=96 width=6 start=(1611, 0, -59) end=(1694, 2, -107)
+SPLINE 20 len=815 width=8 start=(1769, 5, 22) end=(1433, 0, -311)
+SPLINE 21 len=145 width=6 start=(1654, 1, -165) end=(1756, 5, -268)
+SPLINE 22 len=145 width=7 start=(313, 0, 724) end=(312, 1, 869)
+SPLINE 23 len=163 width=7 start=(475, 0, 957) end=(479, 0, 795)
+SPLINE 24 len=175 width=7 start=(390, 0, 752) end=(391, 0, 577)
+SPLINE 25 len=191 width=7 start=(200, 0, 646) end=(391, 0, 652)
+SPLINE 26 len=110 width=5.2 start=(90, 0, 744) end=(200, 0, 744)
+SPLINE 27 len=110 width=5.2 start=(90, 0, 785) end=(200, 0, 785)
+SPLINE 28 len=110 width=5.5 start=(90, 0, 828) end=(200, 0, 828)
+SPLINE 29 len=85 width=4.5 start=(160, 0, 743) end=(159, 0, 828)
+SPLINE 30 len=85 width=4.2 start=(129, 0, 743) end=(128, 0, 828)
+SPLINE 31 len=142 width=5.5 start=(243, 0, 710) end=(244, 0, 851)
+SPLINE 32 len=113 width=5.5 start=(200, 0, 750) end=(313, 0, 750)
+SPLINE 33 len=112 width=5.5 start=(200, 0, 835) end=(313, 1, 835)
+SPLINE 34 len=183 width=5.5 start=(628, 1, 1849) end=(716, 1, 1889)
+SPLINE 35 len=200 width=6 start=(-351, 15, -420) end=(-241, 15, -322)
+SPLINE 36 len=190 width=5.2 start=(-307, 15, -329) end=(-241, 15, -322)
+SPLINE 37 len=139 width=5.2 start=(612, 2, 1840) end=(716, 1, 1889)
+Total road length 17647 m
+main settlement at (1379, 0, 1345)
+ROOT Exploration Map
+ROOT Player
+ROOT Sun
+ROOT map
+ROOT road
+ROOT main settlement
+ROOT out side house
+ROOT hound v.4 drivable
+ROOT clif
+ROOT GameObject
+ROOT 07 Roadside Permanent Buildings
+ROOT 08 Roadside Ruined Buildings
+ROOT 09 Wasteland Village Details
+ROOT main house
+ROOT 10 Exploration Town (Near-Future)
+ROOT 11 Ruined Near-Future Houses
+ROOT 12 Forest Camps
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/TraficLights/LampPost_A.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/TraficLights/LampPost_B.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Powerpoles/Powerpole_A_A.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Powerpoles/Powerpole_B_A.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_A.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_B.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_C.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_D.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_E.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Signs/StreetSigns/StreetSign_F.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_A.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_B.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_C.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadBlock_D.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadCone_A.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/RoadBlocks/RoadCone_B.prefab
+ok Assets/LowpolyStreetPack/Prefabs/Foliage/Bushes/Bush_A.prefab
+ok Assets/LowpolyStreetPack/Prefabs/Foliage/Bushes/Bush_C.prefab
+ok Assets/LowpolyStreetPack/Prefabs/Foliage/Bushes/Bush_D.prefab
+ok Assets/Awbmecreations/Mobile Optimize-Free Low Poly Cars/Prefabs/Classic Car_9.prefab
+ok Assets/Awbmecreations/Mobile Optimize-Free Low Poly Cars/Prefabs/N Van_10.prefab
+ok Assets/ithappy/Apocalypse_Free/Prefabs/Props/Apocalypse_Car_01.prefab
+ok Assets/ithappy/Apocalypse_Free/Prefabs/Environment/Road_Barrier_01.prefab
+ok Assets/ithappy/Apocalypse_Free/Prefabs/Props/Signs_Shield.prefab
+ok Assets/ithappy/Apocalypse_Free/Prefabs/Props/Fuel_Canister.prefab
+ok Assets/ithappy/Apocalypse_Free/Prefabs/Props/Concrete_Fence.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/FuseBox/FuseBox.prefab
+ok Assets/LowpolyStreetPack/Prefabs/StreetProps/Hidrant/Hidrant.prefab

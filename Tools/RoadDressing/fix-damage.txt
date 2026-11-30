@@ -1,0 +1,1 @@
+Cleared road damage materials (4): damage Assets/Environment/SmallRuinedDistrict/Materials/Broken Asphalt Overlay.mat, crack Assets/Environment/SmallRuinedDistrict/Materials/AsphaltCrackLong Overlay.mat, crack Assets/Environment/SmallRuinedDistrict/Materials/AsphaltCrackBranch Overlay.mat, crack Assets/Environment/SmallRuinedDistrict/Materials/AsphaltCrackWeb Overlay.mat

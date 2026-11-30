@@ -1,0 +1,14 @@
+2026-11-30 오전 12:01:22
+Delete all saves + settings
+Game save folder deleted (2 file(s)): C:/Users/user/AppData/LocalLow/DeepBlue STUDIO/Alpha Project\Saves
+Editor PlayerPrefs deleted.
+Build PlayerPrefs deleted: HKCU\Software\DeepBlue STUDIO\Alpha Project
+
+After:
+Company / Product: DeepBlue STUDIO / Alpha Project
+Save folder: C:/Users/user/AppData/LocalLow/DeepBlue STUDIO/Alpha Project\Saves
+  (no save)
+Editor PlayerPrefs (HKCU\Software\Unity\UnityEditor\DeepBlue STUDIO\Alpha Project):
+  (none)
+Build PlayerPrefs (HKCU\Software\DeepBlue STUDIO\Alpha Project): none
+Builds never include these. They live only on this PC.

@@ -1,0 +1,36 @@
+Exploration Area near-future town
+Backup: Backups/NearFutureBuildings_20261128-234459/ExplorationBlockout.unity
+Area: Center: (191.10, 0.25, 681.40), Extents: (145.30, 0.00, 145.30)
+BUILD Ruined Town Building 01 spline=12 centre=(104.08, 547.01) size=15.3x12.9 floors=2 ground=0.00 slope=0.00
+BUILD Ruined Town Building 02 spline=12 centre=(102.48, 567.84) size=15.2x10.2 floors=2 ground=0.00 slope=0.00
+BUILD Ruined Town Building 03 spline=12 centre=(101.97, 591.72) size=14.4x9.8 floors=3 ground=0.00 slope=0.00
+BUILD Ruined Town Building 04 spline=12 centre=(115.55, 599.40) size=10.0x9.5 floors=2 ground=0.00 slope=0.00
+BUILD Ruined Town Building 05 spline=12 centre=(130.43, 599.69) size=13.5x9.0 floors=3 ground=0.00 slope=0.00
+BUILD Ruined Town Building 06 spline=12 centre=(154.28, 598.16) size=11.4x12.3 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 07 spline=12 centre=(172.18, 599.32) size=13.4x10.1 floors=2 ground=0.00 slope=0.00
+BUILD Ruined Town Building 08 spline=12 centre=(188.10, 597.60) size=14.7x10.8 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 09 spline=12 centre=(188.07, 576.74) size=14.6x10.9 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 10 spline=12 centre=(187.47, 555.86) size=14.8x12.2 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 11 spline=12 centre=(77.99, 546.70) size=13.6x12.2 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 12 spline=12 centre=(79.16, 567.57) size=14.0x9.4 floors=3 ground=0.00 slope=0.00
+BUILD Ruined Town Building 13 spline=12 centre=(78.45, 591.44) size=15.9x10.2 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 14 spline=12 centre=(106.52, 622.29) size=12.2x9.4 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 15 spline=12 centre=(124.38, 622.78) size=14.6x10.2 floors=3 ground=0.00 slope=0.00
+BUILD Ruined Town Building 16 spline=12 centre=(148.23, 623.51) size=11.0x11.5 floors=2 ground=0.00 slope=0.00
+BUILD Ruined Town Building 17 spline=12 centre=(169.10, 623.53) size=13.8x11.4 floors=2 ground=0.00 slope=0.00
+BUILD Ruined Town Building 18 spline=12 centre=(213.27, 606.64) size=12.1x12.6 floors=3 ground=0.00 slope=0.00
+BUILD Ruined Town Building 19 spline=12 centre=(213.08, 585.74) size=15.6x12.1 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 20 spline=12 centre=(212.33, 561.88) size=11.0x10.5 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 21 spline=14 centre=(102.26, 649.55) size=10.3x10.6 floors=2 ground=0.00 slope=0.00
+BUILD Ruined Town Building 22 spline=14 centre=(102.20, 667.46) size=10.4x10.4 floors=3 ground=0.00 slope=0.00
+BUILD Ruined Town Building 23 spline=14 centre=(103.21, 685.39) size=14.4x12.4 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 24 spline=14 centre=(130.05, 690.08) size=11.5x10.9 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 25 spline=14 centre=(150.95, 690.02) size=10.6x11.0 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 26 spline=14 centre=(168.86, 690.97) size=10.8x9.1 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 27 spline=14 centre=(187.08, 673.84) size=14.7x12.6 floors=3 ground=0.00 slope=0.00
+BUILD Town Building 28 spline=14 centre=(188.82, 649.97) size=10.4x9.2 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 29 spline=14 centre=(188.60, 629.08) size=11.4x9.7 floors=2 ground=0.00 slope=0.00
+BUILD Town Building 30 spline=14 centre=(78.28, 613.80) size=11.9x10.1 floors=3 ground=0.00 slope=0.00
+REJECTED road or junction too close: 31
+REJECTED existing building or prop: 28
+TOTAL 30 town buildings (14 ruined, 16 intact)

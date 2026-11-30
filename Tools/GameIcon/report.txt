@@ -1,0 +1,6 @@
+2026-11-29 오후 11:49:34
+Importer: type=Default shape=Texture2D compression=Uncompressed mipmaps=False
+Default icon: Assets/Icons/GameIcon.png
+Standalone sizes: 1024,512,256,128,64,48,32,16
+Standalone icons: Assets/Icons/GameIcon.png | Assets/Icons/GameIcon.png | Assets/Icons/GameIcon.png | Assets/Icons/GameIcon.png | Assets/Icons/GameIcon.png | Assets/Icons/GameIcon.png | Assets/Icons/GameIcon.png | Assets/Icons/GameIcon.png
+

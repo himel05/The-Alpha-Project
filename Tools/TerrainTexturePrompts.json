@@ -1,0 +1,21 @@
+{
+  "generator": "Built-in image_gen",
+  "prompts": [
+    {
+      "name": "WastelandSand",
+      "prompt": "Use case: photorealistic-natural. Asset type: production Unity Terrain seamless tiling albedo texture, a single square 1024x1024 image. Orthographic straight-down scan of a flat ground patch spanning about 4 metres. Completely fills the square, no horizon or perspective, no borders, no text, no labels. Physically plausible detailed surface, soft uniform neutral ambient lighting, no baked directional shadows, no highlights or vignette. Edge-to-edge seamless periodic material, even distribution of detail and color across all edges, avoid recognizable large repeating landmarks. Post-apocalyptic realistic environment, restrained muted palette. Dry windblown wasteland sand mixed with fine dusty gravel. Desaturated pale sand beige, warm grey and ochre-brown grains, scattered tiny flat pebbles, extremely subtle broken wind ripples. Dry, chalky, matte, sparse fine hairline cracking. No vegetation, no large rocks, no dramatic dunes, no orange saturation."
+    },
+    {
+      "name": "CrackedEarth",
+      "prompt": "Use case: photorealistic-natural. Asset type: production Unity Terrain seamless tiling albedo texture, a single square 1024x1024 image. Orthographic straight-down scan of a flat ground patch spanning about 4 metres. Completely fills the square, no horizon or perspective, no borders, no text, no labels. Physically plausible detailed surface, soft uniform neutral ambient lighting, no baked directional shadows, no highlights or vignette. Edge-to-edge seamless periodic material, even distribution of detail and color across all edges, avoid recognizable large repeating landmarks. Post-apocalyptic realistic environment, restrained muted palette. Desiccated compacted earth and fragmented weathered stone. Muted taupe, dusty grey-brown, slight ochre, small irregular earth plates with thin branching dry fissures and gravel fragments. Natural non-uniform cracking, medium fine texture, not a rigid cellular pattern. Dry stony transition soil, no plants."
+    },
+    {
+      "name": "AshenMoss",
+      "prompt": "Use case: photorealistic-natural. Asset type: production Unity Terrain seamless tiling albedo texture, a single square 1024x1024 image. Orthographic straight-down scan of a flat ground patch spanning about 4 metres. Completely fills the square, no horizon or perspective, no borders, no text, no labels. Physically plausible detailed surface, soft uniform neutral ambient lighting, no baked directional shadows, no highlights or vignette. Edge-to-edge seamless periodic material, even distribution of detail and color across all edges, avoid recognizable large repeating landmarks. Post-apocalyptic realistic environment, restrained muted palette. Ruined urban soil slowly reclaimed by sparse low olive-grey moss, dusty dead grass and lichen. Muted dirty olive green and sage-grey covering about 50 percent, remaining area grey-brown compacted soil, tiny degraded concrete chips and grit. Flat ground texture, very low short moss patches, no tall grass blades, no flowers. Post-apocalyptic exhausted vegetation, no vibrant green, no lawn."
+    },
+    {
+      "name": "BrokenConcrete",
+      "prompt": "Use case: photorealistic-natural. Asset type: production Unity Terrain seamless tiling albedo texture, a single square 1024x1024 image. Orthographic straight-down scan of a flat ground patch spanning about 4 metres. Completely fills the square, no horizon or perspective, no borders, no text, no labels. Physically plausible detailed surface, soft uniform neutral ambient lighting, no baked directional shadows, no highlights or vignette. Edge-to-edge seamless periodic material, even distribution of detail and color across all edges, avoid recognizable large repeating landmarks. Post-apocalyptic realistic environment, restrained muted palette. Abandoned crumbling urban concrete and asphalt grit. Weathered cold grey with subtle muted olive dust stains, small uneven spalled concrete patches, hairline broken cracks, scattered aggregate and sandy ash. Mostly matte medium-dark grey, subtle sparse dry moss deep in a few fissures. No road markings, no regular pavement grid, no large slabs or objects."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Natural landform verification — deterministic recipe v1
+Backup before sculpt: Backups/Landforms-20261116-220203
+Source: Tools/TerrainLandforms/Source (captured original heights)
+Grid: 1537 x 1537, spacing 1.953125 m
+Before: max=227.08m mean=12.07m steepest=84.58 degrees; samples >55deg=13714, >30deg=64269
+After: max=227.59m mean=11.91m steepest=70.20 degrees; samples >55deg=8057, >30deg=45949
+Maximum height change: 79.28135 m
+Central lowland maximum change: 0 m
+Shared heightmap seams checked: 10, maximum gap=0 m
+PASS: finite heights, central lowland preserved, shared edges continuous, terrain colliders synchronized.
+Existing structure ground sample max change: 0 m (heightmap quantization included)

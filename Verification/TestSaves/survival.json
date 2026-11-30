@@ -1,0 +1,2834 @@
+{
+    "version": 1,
+    "scene": "ExplorationBlockout",
+    "savedUtc": "2026-11-28T17:55:41.1435775Z",
+    "playerPosition": {
+        "x": 1385.31005859375,
+        "y": 10.869999885559082,
+        "z": 1391.489990234375
+    },
+    "playerRotation": {
+        "x": 0.0,
+        "y": 0.82769376039505,
+        "z": 0.0,
+        "w": -0.561180055141449
+    },
+    "inventory": {
+        "health": 100,
+        "counts": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ]
+    },
+    "weapons": {
+        "activeSlot": 2,
+        "ammunition": 0,
+        "rounds": [
+            30,
+            30,
+            0,
+            10
+        ],
+        "owned": [
+            false,
+            false,
+            false,
+            false
+        ]
+    },
+    "vehiclePosition": {
+        "x": 1390.9599609375,
+        "y": 10.427351951599121,
+        "z": 1394.56005859375
+    },
+    "vehicleRotation": {
+        "x": 0.0,
+        "y": 0.8906987905502319,
+        "z": 0.0,
+        "w": -0.45459407567977905
+    },
+    "driving": false,
+    "equipment": {
+        "basicGrill": false,
+        "backBumper": false,
+        "roofLight": false,
+        "windowArmor": false,
+        "frontArmor": false,
+        "frontBumper": false,
+        "bullBar": false,
+        "engineLevel": 0
+    },
+    "world": {
+        "buildings": [
+            {
+                "id": "main house[14]/Basic Wall[37]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[16]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1390.73828125,
+                    "y": 10.347145080566406,
+                    "z": 1378.025146484375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[18]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1384.841552734375,
+                    "y": 6.847070693969727,
+                    "z": 1376.3382568359375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[56]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[26]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1376.71337890625,
+                    "y": 13.847220420837402,
+                    "z": 1378.5162353515625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[49]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[11]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1398.8131103515625,
+                    "y": 13.847220420837402,
+                    "z": 1387.8399658203125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[52]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[3]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1392.1724853515625,
+                    "y": 13.847220420837402,
+                    "z": 1387.4415283203125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[1]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1397.3255615234375,
+                    "y": 6.847070693969727,
+                    "z": 1390.41650390625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[29]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1375.225830078125,
+                    "y": 6.847070693969727,
+                    "z": 1381.0927734375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[48]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[14]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1395.1475830078125,
+                    "y": 13.847220420837402,
+                    "z": 1382.2884521484375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[44]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[23]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1380.4322509765625,
+                    "y": 10.347145080566406,
+                    "z": 1372.074951171875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[26]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1376.71337890625,
+                    "y": 6.847070693969727,
+                    "z": 1378.5162353515625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[43]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[17]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1388.1617431640625,
+                    "y": 10.347145080566406,
+                    "z": 1376.53759765625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Wall With Door[68]",
+                "prefab": "Wall With Door",
+                "support": "main house[14]/Basic Base[4]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1388.8521728515625,
+                    "y": 10.347145080566406,
+                    "z": 1387.2421875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 0.796650767326355,
+                    "y": 2.9751415252685547
+                },
+                "side": 0,
+                "opening": true,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[45]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[22]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1383.0087890625,
+                    "y": 10.347145080566406,
+                    "z": 1373.5625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[3]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1392.1724853515625,
+                    "y": 6.847070693969727,
+                    "z": 1387.4415283203125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[22]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1382.2650146484375,
+                    "y": 6.847070693969727,
+                    "z": 1374.850830078125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[5]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1384.4429931640625,
+                    "y": 6.847070693969727,
+                    "z": 1382.9788818359375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[54]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[16]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1389.9945068359375,
+                    "y": 13.847220420837402,
+                    "z": 1379.3133544921875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[66]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[27]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1379.2899169921875,
+                    "y": 13.847220420837402,
+                    "z": 1380.0037841796875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[64]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[19]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1383.35400390625,
+                    "y": 13.847220420837402,
+                    "z": 1378.914794921875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[15]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1392.571044921875,
+                    "y": 6.847070693969727,
+                    "z": 1380.8009033203125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[23]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1379.6884765625,
+                    "y": 6.847070693969727,
+                    "z": 1373.36328125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[47]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[13]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1397.72412109375,
+                    "y": 13.847220420837402,
+                    "z": 1383.7760009765625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[63]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[6]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1385.9305419921875,
+                    "y": 13.847220420837402,
+                    "z": 1380.40234375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[59]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[10]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1396.236572265625,
+                    "y": 13.847220420837402,
+                    "z": 1386.3525390625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[32]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[29]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1374.4820556640625,
+                    "y": 10.347145080566406,
+                    "z": 1382.381103515625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 0.571442186832428,
+                    "y": 2.9750773906707764
+                },
+                "side": 0,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[57]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[29]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1375.225830078125,
+                    "y": 13.847220420837402,
+                    "z": 1381.0927734375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[28]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1377.8023681640625,
+                    "y": 6.847070693969727,
+                    "z": 1382.580322265625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[65]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[25]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1380.7774658203125,
+                    "y": 13.847220420837402,
+                    "z": 1377.42724609375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[9]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1393.6600341796875,
+                    "y": 6.847070693969727,
+                    "z": 1384.864990234375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[41]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[13]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1398.4678955078125,
+                    "y": 10.347145080566406,
+                    "z": 1382.4876708984375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Wall With Window[35]",
+                "prefab": "Wall With Window",
+                "support": "main house[14]/Basic Base[26]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1375.4251708984375,
+                    "y": 10.347145080566406,
+                    "z": 1377.7724609375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.9659258723258972,
+                    "z": 0.0,
+                    "w": -0.25881901383399963
+                },
+                "footprint": {
+                    "x": 0.5714423656463623,
+                    "y": 2.9750776290893555
+                },
+                "side": 1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[62]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[7]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1388.5069580078125,
+                    "y": 13.847220420837402,
+                    "z": 1381.889892578125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[42]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[14]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1395.891357421875,
+                    "y": 10.347145080566406,
+                    "z": 1381.0001220703125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[20]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1381.866455078125,
+                    "y": 6.847070693969727,
+                    "z": 1381.4913330078125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[13]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1397.72412109375,
+                    "y": 6.847070693969727,
+                    "z": 1383.7760009765625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[27]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1379.2899169921875,
+                    "y": 6.847070693969727,
+                    "z": 1380.0037841796875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[50]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[1]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1397.3255615234375,
+                    "y": 13.847220420837402,
+                    "z": 1390.41650390625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[38]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[1]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1396.581787109375,
+                    "y": 10.347145080566406,
+                    "z": 1391.704833984375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 0.571442186832428,
+                    "y": 2.9750773906707764
+                },
+                "side": 0,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[7]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1388.5069580078125,
+                    "y": 6.847070693969727,
+                    "z": 1381.889892578125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[31]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[21]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1381.6671142578125,
+                    "y": 10.347145080566406,
+                    "z": 1384.8116455078125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.25881901383399963,
+                    "z": 0.0,
+                    "w": -0.9659258723258972
+                },
+                "footprint": {
+                    "x": 0.5714420676231384,
+                    "y": 2.9750771522521973
+                },
+                "side": 3,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[4]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1389.595947265625,
+                    "y": 6.847070693969727,
+                    "z": 1385.9539794921875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[17]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1387.41796875,
+                    "y": 6.847070693969727,
+                    "z": 1377.8258056640625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[6]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1385.9305419921875,
+                    "y": 6.847070693969727,
+                    "z": 1380.40234375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[16]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1389.9945068359375,
+                    "y": 6.847070693969727,
+                    "z": 1379.3133544921875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[60]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[9]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1393.6600341796875,
+                    "y": 13.847220420837402,
+                    "z": 1384.864990234375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[24]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1378.200927734375,
+                    "y": 6.847070693969727,
+                    "z": 1375.9398193359375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[34]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[23]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1378.400146484375,
+                    "y": 10.347145080566406,
+                    "z": 1372.6195068359375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.9659258723258972,
+                    "z": 0.0,
+                    "w": -0.25881901383399963
+                },
+                "footprint": {
+                    "x": 0.5714423656463623,
+                    "y": 2.9750776290893555
+                },
+                "side": 1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[33]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[29]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1373.9376220703125,
+                    "y": 10.347145080566406,
+                    "z": 1380.3489990234375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.9659258723258972,
+                    "z": 0.0,
+                    "w": -0.25881901383399963
+                },
+                "footprint": {
+                    "x": 0.5714423656463623,
+                    "y": 2.9750776290893555
+                },
+                "side": 1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Wall With Window[36]",
+                "prefab": "Wall With Window",
+                "support": "main house[14]/Basic Base[18]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1385.585205078125,
+                    "y": 10.347145080566406,
+                    "z": 1375.050048828125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[55]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[24]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1378.200927734375,
+                    "y": 13.847220420837402,
+                    "z": 1375.9398193359375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[58]",
+                "prefab": "Basic Roof",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1387.01953125,
+                    "y": 13.847220420837402,
+                    "z": 1384.4664306640625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[51]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[2]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1394.7490234375,
+                    "y": 13.847220420837402,
+                    "z": 1388.928955078125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[39]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/Basic Base[1]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1398.61376953125,
+                    "y": 10.347145080566406,
+                    "z": 1391.1602783203125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.25881901383399963,
+                    "z": 0.0,
+                    "w": -0.9659258723258972
+                },
+                "footprint": {
+                    "x": 0.5714420676231384,
+                    "y": 2.9750771522521973
+                },
+                "side": 3,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[11]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1398.8131103515625,
+                    "y": 6.847070693969727,
+                    "z": 1387.8399658203125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[46]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/GameObject[12]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1400.3006591796875,
+                    "y": 13.847220420837402,
+                    "z": 1385.2635498046875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[2]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1394.7490234375,
+                    "y": 6.847070693969727,
+                    "z": 1388.928955078125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[19]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1383.35400390625,
+                    "y": 6.847070693969727,
+                    "z": 1378.914794921875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[67]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[20]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1381.866455078125,
+                    "y": 13.847220420837402,
+                    "z": 1381.4913330078125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Wall[40]",
+                "prefab": "Basic Wall",
+                "support": "main house[14]/GameObject[12]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1401.04443359375,
+                    "y": 10.347145080566406,
+                    "z": 1383.9752197265625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.5000001192092896,
+                    "z": 0.0,
+                    "w": -0.8660253882408142
+                },
+                "footprint": {
+                    "x": 0.5714428424835205,
+                    "y": 2.9750771522521973
+                },
+                "side": 2,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[61]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[8]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1391.08349609375,
+                    "y": 13.847220420837402,
+                    "z": 1383.37744140625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Roof[53]",
+                "prefab": "Basic Roof",
+                "support": "main house[14]/Basic Base[15]",
+                "secondarySupport": "",
+                "kind": 2,
+                "position": {
+                    "x": 1392.571044921875,
+                    "y": 13.847220420837402,
+                    "z": 1380.8009033203125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[25]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1380.7774658203125,
+                    "y": 6.847070693969727,
+                    "z": 1377.42724609375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[8]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1391.08349609375,
+                    "y": 6.847070693969727,
+                    "z": 1383.37744140625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[21]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1380.37890625,
+                    "y": 6.847070693969727,
+                    "z": 1384.06787109375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/GameObject[12]",
+                "prefab": "GameObject",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1400.3006591796875,
+                    "y": 6.847070693969727,
+                    "z": 1385.2635498046875
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[14]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1395.1475830078125,
+                    "y": 6.847070693969727,
+                    "z": 1382.2884521484375
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[10]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1396.236572265625,
+                    "y": 6.847070693969727,
+                    "z": 1386.3525390625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Wall With Window[30]",
+                "prefab": "Wall With Window",
+                "support": "main house[14]/Basic Base[3]",
+                "secondarySupport": "",
+                "kind": 1,
+                "position": {
+                    "x": 1391.4287109375,
+                    "y": 10.347145080566406,
+                    "z": 1388.729736328125
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 0.571442186832428,
+                    "y": 2.9750773906707764
+                },
+                "side": 0,
+                "opening": false,
+                "doorOpen": false
+            },
+            {
+                "id": "main house[14]/Basic Base[0]",
+                "prefab": "Basic Base",
+                "support": "",
+                "secondarySupport": "",
+                "kind": 0,
+                "position": {
+                    "x": 1387.01953125,
+                    "y": 6.847070693969727,
+                    "z": 1384.4664306640625
+                },
+                "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.8660253882408142,
+                    "z": 0.0,
+                    "w": -0.5000000596046448
+                },
+                "footprint": {
+                    "x": 2.9750635623931885,
+                    "y": 2.9750635623931885
+                },
+                "side": -1,
+                "opening": false,
+                "doorOpen": false
+            }
+        ],
+        "pickups": [
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Two Storey Woods 02[6]",
+                "item": 8,
+                "quantity": 10,
+                "position": {
+                    "x": 273.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 621.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Storehouse Woods 03[14]",
+                "item": 8,
+                "quantity": 5,
+                "position": {
+                    "x": 251.309814453125,
+                    "y": 9.375213623046875,
+                    "z": 676.4898681640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Storehouse Woods 02[13]",
+                "item": 8,
+                "quantity": 10,
+                "position": {
+                    "x": 256.3095703125,
+                    "y": 9.375213623046875,
+                    "z": 676.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Sniper Ammo Pickup[4]",
+                "item": 4,
+                "quantity": 10,
+                "position": {
+                    "x": 1370.6201171875,
+                    "y": 9.820204734802246,
+                    "z": 1360.6275634765625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.000019067159882979468,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/House Supplies[12]/House Woods 03[4]",
+                "item": 8,
+                "quantity": 5,
+                "position": {
+                    "x": 1387.01953125,
+                    "y": 10.408885955810547,
+                    "z": 1384.4664306640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Two Storey Scrap 02[5]",
+                "item": 0,
+                "quantity": 8,
+                "position": {
+                    "x": 276.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 614.4898681640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Shop Bandage[3]",
+                "item": 9,
+                "quantity": 1,
+                "position": {
+                    "x": 234.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 583.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Rifle Ammo Pickup[0]",
+                "item": 1,
+                "quantity": 30,
+                "position": {
+                    "x": 1374.0682373046875,
+                    "y": 9.732100486755371,
+                    "z": 1356.2962646484375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.000011521790838742163,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Medical Kit Pickup[5]",
+                "item": 5,
+                "quantity": 1,
+                "position": {
+                    "x": 1373.362548828125,
+                    "y": 9.903109550476074,
+                    "z": 1354.8292236328125
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.00015356729272753,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Storehouse Scrap 01[12]",
+                "item": 0,
+                "quantity": 5,
+                "position": {
+                    "x": 260.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 671.4898681640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Woods 03 Pickup[10]",
+                "item": 8,
+                "quantity": 5,
+                "position": {
+                    "x": 1372.392822265625,
+                    "y": 9.814501762390137,
+                    "z": 1352.9371337890625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.000005186393536860123,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/House Supplies[12]/House Medical Kit[0]",
+                "item": 5,
+                "quantity": 1,
+                "position": {
+                    "x": 1379.2899169921875,
+                    "y": 10.50761604309082,
+                    "z": 1380.0037841796875
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Scrap Metal 02 Pickup[7]",
+                "item": 0,
+                "quantity": 8,
+                "position": {
+                    "x": 1370.1546630859375,
+                    "y": 9.970941543579102,
+                    "z": 1359.36474609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.0002400076627964154,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Bandage Pickup[6]",
+                "item": 9,
+                "quantity": 1,
+                "position": {
+                    "x": 1372.9171142578125,
+                    "y": 9.843761444091797,
+                    "z": 1355.944580078125
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.00014056505460757762,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Pistol Ammo Pickup[1]",
+                "item": 2,
+                "quantity": 15,
+                "position": {
+                    "x": 1372.9556884765625,
+                    "y": 9.76966381072998,
+                    "z": 1357.467529296875
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.00003427639967412688,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Shop Scrap 01[1]",
+                "item": 0,
+                "quantity": 5,
+                "position": {
+                    "x": 241.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 578.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Workshop Woods 03[10]",
+                "item": 8,
+                "quantity": 5,
+                "position": {
+                    "x": 226.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 617.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/House Supplies[12]/House Bandage A[1]",
+                "item": 9,
+                "quantity": 1,
+                "position": {
+                    "x": 1385.9305419921875,
+                    "y": 10.429478645324707,
+                    "z": 1380.40234375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/House Supplies[12]/House Scrap 01[3]",
+                "item": 0,
+                "quantity": 5,
+                "position": {
+                    "x": 1396.236572265625,
+                    "y": 10.377561569213867,
+                    "z": 1386.3525390625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Workshop Bandage[9]",
+                "item": 9,
+                "quantity": 1,
+                "position": {
+                    "x": 229.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 610.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Shop Woods 03[2]",
+                "item": 8,
+                "quantity": 5,
+                "position": {
+                    "x": 238.3095703125,
+                    "y": 9.375213623046875,
+                    "z": 583.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Workshop Scrap 03[8]",
+                "item": 0,
+                "quantity": 10,
+                "position": {
+                    "x": 221.3095703125,
+                    "y": 9.375213623046875,
+                    "z": 610.4898681640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Scrap Metal 01 Pickup[2]",
+                "item": 0,
+                "quantity": 5,
+                "position": {
+                    "x": 1370.6356201171875,
+                    "y": 9.852092742919922,
+                    "z": 1358.15771484375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.00003382278737262823,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Two Storey Scrap 03[7]",
+                "item": 0,
+                "quantity": 10,
+                "position": {
+                    "x": 277.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 621.4898681640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Two Storey Bandage[4]",
+                "item": 9,
+                "quantity": 1,
+                "position": {
+                    "x": 270.3095703125,
+                    "y": 9.375213623046875,
+                    "z": 614.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/House Supplies[12]/House Bandage B[2]",
+                "item": 9,
+                "quantity": 1,
+                "position": {
+                    "x": 1391.08349609375,
+                    "y": 10.429478645324707,
+                    "z": 1383.37744140625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Storehouse Medical Kit[11]",
+                "item": 5,
+                "quantity": 1,
+                "position": {
+                    "x": 251.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 671.4898681640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Scrap Metal 03 Pickup[8]",
+                "item": 0,
+                "quantity": 10,
+                "position": {
+                    "x": 1369.6729736328125,
+                    "y": 9.876181602478027,
+                    "z": 1360.572998046875
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.000007303605343622621,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Exploration Structure Supplies[11]/Shop Medical Kit[0]",
+                "item": 5,
+                "quantity": 1,
+                "position": {
+                    "x": 235.3096923828125,
+                    "y": 9.375213623046875,
+                    "z": 578.48974609375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Ration Pickup[3]",
+                "item": 3,
+                "quantity": 2,
+                "position": {
+                    "x": 1371.65869140625,
+                    "y": 9.812907218933105,
+                    "z": 1359.641845703125
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -0.000022360487491823733,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            },
+            {
+                "id": "Inventory Pickups[8]/Woods 02 Pickup[9]",
+                "item": 8,
+                "quantity": 10,
+                "position": {
+                    "x": 1371.874755859375,
+                    "y": 9.837894439697266,
+                    "z": 1354.2376708984375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": -5.55528970380692e-7,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                "respawnRemaining": 0.0
+            }
+        ],
+        "remainingWeapons": [
+            "GameObject[10]/AK74 Pickup[0]",
+            "GameObject[10]/M107 Pickup[2]",
+            "GameObject[10]/M4 Pickup[1]"
+        ],
+        "enemies": [
+            {
+                "position": {
+                    "x": 154.0877685546875,
+                    "y": 0.2199999988079071,
+                    "z": 563.1383056640625
+                },
+                "spawnPosition": {
+                    "x": 154.0877685546875,
+                    "y": 0.2199999988079071,
+                    "z": 563.1383056640625
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.017906472086906433,
+                    "z": 0.0,
+                    "w": 0.999839723110199
+                },
+                "weapon": 0,
+                "appearance": 0,
+                "magazine": 15,
+                "reserve": 30,
+                "food": 1,
+                "medkits": 1,
+                "health": 100.0,
+                "respawnRemaining": 1800.0,
+                "dead": false,
+                "hasLootWeapon": false,
+                "roadside": false
+            },
+            {
+                "position": {
+                    "x": 137.61219787597656,
+                    "y": 0.1599999964237213,
+                    "z": 567.0657348632813
+                },
+                "spawnPosition": {
+                    "x": 137.61219787597656,
+                    "y": 0.1599999964237213,
+                    "z": 567.0657348632813
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.045015886425971985,
+                    "z": 0.0,
+                    "w": 0.9989863038063049
+                },
+                "weapon": 0,
+                "appearance": 3,
+                "magazine": 15,
+                "reserve": 30,
+                "food": 1,
+                "medkits": 1,
+                "health": 100.0,
+                "respawnRemaining": 1800.0,
+                "dead": false,
+                "hasLootWeapon": false,
+                "roadside": false
+            },
+            {
+                "position": {
+                    "x": 163.7815704345703,
+                    "y": 0.1599999964237213,
+                    "z": 542.4427490234375
+                },
+                "spawnPosition": {
+                    "x": 163.7815704345703,
+                    "y": 0.1599999964237213,
+                    "z": 542.4427490234375
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.7232715487480164,
+                    "z": 0.0,
+                    "w": -0.6905637979507446
+                },
+                "weapon": 0,
+                "appearance": 1,
+                "magazine": 15,
+                "reserve": 30,
+                "food": 1,
+                "medkits": 1,
+                "health": 100.0,
+                "respawnRemaining": 1800.0,
+                "dead": false,
+                "hasLootWeapon": false,
+                "roadside": false
+            },
+            {
+                "position": {
+                    "x": 162.4351348876953,
+                    "y": 0.2199999988079071,
+                    "z": 553.4471435546875
+                },
+                "spawnPosition": {
+                    "x": 162.4351348876953,
+                    "y": 0.2199999988079071,
+                    "z": 553.4471435546875
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.0711175948381424,
+                    "z": 0.0,
+                    "w": 0.9974679350852966
+                },
+                "weapon": 1,
+                "appearance": 0,
+                "magazine": 30,
+                "reserve": 60,
+                "food": 1,
+                "medkits": 1,
+                "health": 100.0,
+                "respawnRemaining": 1800.0,
+                "dead": false,
+                "hasLootWeapon": false,
+                "roadside": false
+            },
+            {
+                "position": {
+                    "x": 146.9210662841797,
+                    "y": 0.1599999964237213,
+                    "z": 562.5059814453125
+                },
+                "spawnPosition": {
+                    "x": 146.9210662841797,
+                    "y": 0.1599999964237213,
+                    "z": 562.5059814453125
+                },
+                "rotation": {
+                    "x": 0.0,
+                    "y": 0.792147696018219,
+                    "z": 0.0,
+                    "w": -0.6103294491767883
+                },
+                "weapon": 1,
+                "appearance": 2,
+                "magazine": 30,
+                "reserve": 60,
+                "food": 1,
+                "medkits": 1,
+                "health": 100.0,
+                "respawnRemaining": 1800.0,
+                "dead": false,
+                "hasLootWeapon": false,
+                "roadside": false
+            }
+        ],
+        "allies": {
+            "questStage": 0,
+            "companionRecruited": false,
+            "companionWaiting": false,
+            "companionPosition": {
+                "x": -298.699951171875,
+                "y": 14.988096237182617,
+                "z": -331.9999694824219
+            }
+        }
+    }
+}

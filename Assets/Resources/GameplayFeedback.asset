@@ -1,0 +1,259 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: be95399f721c2c743acdab62092d90f4, type: 3}
+  m_Name: GameplayFeedback
+  m_EditorClassIdentifier: Assembly-CSharp::AlphaProject.GameplayFeedbackLibrary
+  sounds:
+  - id: Pistol
+    clips:
+    - {fileID: 8300000, guid: 99348524f0ef5b3469b6d1976f17370c, type: 3}
+    - {fileID: 8300000, guid: 0910b552636052c42a5d5fb6d168dc27, type: 3}
+    - {fileID: 8300000, guid: 8115c336b0fa59f41b1cb0af599a2271, type: 3}
+    volume: 0.65
+    distance: 90
+  - id: Rifle
+    clips:
+    - {fileID: 8300000, guid: 7a1788b10a259394b9019d21bef463ae, type: 3}
+    - {fileID: 8300000, guid: 4ae73664f9fa52f41b51a2e050901696, type: 3}
+    - {fileID: 8300000, guid: ada2ae050ed4f114eba3fab31db4313e, type: 3}
+    volume: 0.6
+    distance: 120
+  - id: ReloadPistol
+    clips:
+    - {fileID: 8300000, guid: 6e95c1f9872c66348afdabf419de6f7a, type: 3}
+    volume: 0.45
+    distance: 25
+  - id: ReadyPistol
+    clips:
+    - {fileID: 8300000, guid: 0691163014aba1549afecc26fec14ab4, type: 3}
+    volume: 0.4
+    distance: 25
+  - id: EquipPistol
+    clips:
+    - {fileID: 8300000, guid: 2b0c5653779f53f47bdfef4344b73cd6, type: 3}
+    - {fileID: 8300000, guid: 1adebd98321258449a4307c51780352e, type: 3}
+    volume: 0.35
+    distance: 25
+  - id: ReloadRifle
+    clips:
+    - {fileID: 8300000, guid: 08edb2bef8ffb1f4a8de1858af2f36fb, type: 3}
+    volume: 0.45
+    distance: 25
+  - id: ReadyRifle
+    clips:
+    - {fileID: 8300000, guid: d80439cbec359c2429722491566cc218, type: 3}
+    volume: 0.4
+    distance: 25
+  - id: EquipRifle
+    clips:
+    - {fileID: 8300000, guid: 43c1734fa36d1674caeee38cab0f249e, type: 3}
+    - {fileID: 8300000, guid: d0b14abf562284a408a90d207c988ce6, type: 3}
+    volume: 0.35
+    distance: 25
+  - id: WalkGrass
+    clips:
+    - {fileID: 8300000, guid: 551d550ab98e3cc4bb7793e752fe8628, type: 3}
+    - {fileID: 8300000, guid: 18e761ff5ef14fd4588d9283fcc9b829, type: 3}
+    - {fileID: 8300000, guid: 9c0c1f9411026f749bcb3746cd557bec, type: 3}
+    - {fileID: 8300000, guid: 38cb68a2a49e89c46bea091d75b27976, type: 3}
+    - {fileID: 8300000, guid: a62172e6f7275ff4f94c17edc8dfdd0d, type: 3}
+    volume: 0.2
+    distance: 25
+  - id: RunGrass
+    clips:
+    - {fileID: 8300000, guid: 9a30499e47789df48aa9bdb1ec7b0982, type: 3}
+    - {fileID: 8300000, guid: 1d7e7e6569aab5a45a837f470eaddc8b, type: 3}
+    - {fileID: 8300000, guid: 31be579b280d0bc459635877e8c45aee, type: 3}
+    - {fileID: 8300000, guid: c3f3efc1106f84643a38bd21f6826aaf, type: 3}
+    - {fileID: 8300000, guid: 2de8329adc6f9b944a5ab0875fb59924, type: 3}
+    volume: 0.28
+    distance: 25
+  - id: LandGrass
+    clips:
+    - {fileID: 8300000, guid: 6aeefb601c305f64487cebdfacae5b6c, type: 3}
+    - {fileID: 8300000, guid: a967f92e38352bb4291945423de63499, type: 3}
+    - {fileID: 8300000, guid: 856b6d74addb9ad4ab2b7b47bae3e839, type: 3}
+    - {fileID: 8300000, guid: f2bc9c36f73ea50419060ec6eb40c246, type: 3}
+    - {fileID: 8300000, guid: 09226248e570c904a900ec2ecb767a68, type: 3}
+    volume: 0.36
+    distance: 25
+  - id: WalkRock
+    clips:
+    - {fileID: 8300000, guid: 1f0199a4c6005ec4abbb302f71bc036d, type: 3}
+    - {fileID: 8300000, guid: 53e2adf2ac488ef46bb2b4074de9e363, type: 3}
+    - {fileID: 8300000, guid: a03a96c5d1e99b4409ddd79098abd9ab, type: 3}
+    - {fileID: 8300000, guid: 7187dc81f98b8be4eb97bfc4dd9a5abf, type: 3}
+    - {fileID: 8300000, guid: e3cfcb32689b274419ac73380ea96888, type: 3}
+    volume: 0.2
+    distance: 25
+  - id: RunRock
+    clips:
+    - {fileID: 8300000, guid: ecd647025e0a3c04fbd5829fff509e09, type: 3}
+    - {fileID: 8300000, guid: 3bd1b93317b7a3a49b13011cdaa64d0b, type: 3}
+    - {fileID: 8300000, guid: 7b4b6eb734482064c8c1e5fd45d4d76c, type: 3}
+    - {fileID: 8300000, guid: fba95cafa5bba8649a7d269656e7317b, type: 3}
+    - {fileID: 8300000, guid: e924ff5d774024542830602ee674d9a9, type: 3}
+    volume: 0.28
+    distance: 25
+  - id: LandRock
+    clips:
+    - {fileID: 8300000, guid: 3d8f480d252db9449b2f978284506f8e, type: 3}
+    - {fileID: 8300000, guid: 79e6e1370ee1ca747b469e68d0dcb0fe, type: 3}
+    - {fileID: 8300000, guid: b796f7e3b1a4d7344b7ee8d6c077a68f, type: 3}
+    - {fileID: 8300000, guid: 1f080a1e65d584c4ca3e3c75fbb406b3, type: 3}
+    - {fileID: 8300000, guid: 45bc125cb8cb195408490bec63fde615, type: 3}
+    volume: 0.36
+    distance: 25
+  - id: WalkWood
+    clips:
+    - {fileID: 8300000, guid: 8e001351cd7065543a068386cde4c960, type: 3}
+    - {fileID: 8300000, guid: c41fb169b2991c247a5466e00faa6639, type: 3}
+    - {fileID: 8300000, guid: 76c66b3ae15685a45a334b0628d1edd1, type: 3}
+    - {fileID: 8300000, guid: cb9aa4db4b3a12147bf2fe3d88fee270, type: 3}
+    - {fileID: 8300000, guid: 2e832dbb2c7c9ba4e97fd3005fe850b7, type: 3}
+    volume: 0.2
+    distance: 25
+  - id: RunWood
+    clips:
+    - {fileID: 8300000, guid: 505a015d5525e0442ae4a62d5bac304d, type: 3}
+    - {fileID: 8300000, guid: 7ffe843b3b9c8d14792d912d39646105, type: 3}
+    - {fileID: 8300000, guid: 2802b1a72217c464ea0171ad67e835f7, type: 3}
+    - {fileID: 8300000, guid: 88da42c7018c0fa41870ccf17d13da9c, type: 3}
+    - {fileID: 8300000, guid: 8b4e405a508185e428652ccc26469d53, type: 3}
+    volume: 0.28
+    distance: 25
+  - id: LandWood
+    clips:
+    - {fileID: 8300000, guid: bb5ec83ccc5c69f43b31f100278bff91, type: 3}
+    - {fileID: 8300000, guid: 623ad07c146cedd4db6b902fd1612618, type: 3}
+    volume: 0.36
+    distance: 25
+  - id: WalkMetal
+    clips:
+    - {fileID: 8300000, guid: 5e265270fb85126479eef52d8fce3b08, type: 3}
+    - {fileID: 8300000, guid: 3701a5fdf99882f40bc00eb9053eec92, type: 3}
+    - {fileID: 8300000, guid: 2f949b40b7283404099a802630fb2077, type: 3}
+    - {fileID: 8300000, guid: dfff2b3c7dfb43c419592789f0a6ab81, type: 3}
+    - {fileID: 8300000, guid: 812100e3982e56842adb6ba5be867b7a, type: 3}
+    volume: 0.2
+    distance: 25
+  - id: RunMetal
+    clips:
+    - {fileID: 8300000, guid: b25225c72201cd740b16b95b86d57940, type: 3}
+    - {fileID: 8300000, guid: 5e8e6e435e65fe146b588b8a9d2df461, type: 3}
+    - {fileID: 8300000, guid: 8900ae4b297a017448ddb78ea0c2d4da, type: 3}
+    - {fileID: 8300000, guid: be6f9c5983062b9488c5423a7e1fd1e0, type: 3}
+    - {fileID: 8300000, guid: 2244aa424da7d2f439f4c53fa73e8b53, type: 3}
+    volume: 0.28
+    distance: 25
+  - id: LandMetal
+    clips:
+    - {fileID: 8300000, guid: 37cdbcb02c3324849ac457dfc5b1058e, type: 3}
+    - {fileID: 8300000, guid: 8a7a8ee0447e4b5469bce225745d9f42, type: 3}
+    - {fileID: 8300000, guid: 7e629da20f6fdee418e5e60ba9efc23c, type: 3}
+    - {fileID: 8300000, guid: a04e8112fb4cca944baabc0048ff839d, type: 3}
+    - {fileID: 8300000, guid: 5e94f3d51023c5446b59f52c71e0cade, type: 3}
+    volume: 0.36
+    distance: 25
+  - id: EngineIdle
+    clips:
+    - {fileID: 8300000, guid: c502041826854664683f9914f63427b0, type: 3}
+    volume: 0.25
+    distance: 65
+  - id: EngineDrive
+    clips:
+    - {fileID: 8300000, guid: 22cd46996da3b624bb08935264560d8c, type: 3}
+    volume: 0.4
+    distance: 65
+  - id: EngineStart
+    clips:
+    - {fileID: 8300000, guid: f90d2412cefca404cba80202baddb8d1, type: 3}
+    volume: 0.45
+    distance: 50
+  - id: EngineStop
+    clips:
+    - {fileID: 8300000, guid: f2c2effd47aa02342acdf226501387e8, type: 3}
+    volume: 0.4
+    distance: 40
+  - id: VehicleEnter
+    clips:
+    - {fileID: 8300000, guid: 5affcdde455310c4a8b743f88287eb97, type: 3}
+    - {fileID: 8300000, guid: d2db5c2e16b0620439dadf7ce16d993b, type: 3}
+    - {fileID: 8300000, guid: d7795c5fbb9b109498fd2094737f5857, type: 3}
+    volume: 0.35
+    distance: 25
+  - id: VehicleExit
+    clips:
+    - {fileID: 8300000, guid: 821cc8c6a17c0a942991b7cd37379d0c, type: 3}
+    - {fileID: 8300000, guid: 2f8963614c59569459b9f0799d3258e7, type: 3}
+    - {fileID: 8300000, guid: 70b4459937cf304449f4015c0d070a09, type: 3}
+    volume: 0.35
+    distance: 25
+  - id: DoorOpen
+    clips:
+    - {fileID: 8300000, guid: d7b8a08d9f753404f81c522454ff858c, type: 3}
+    - {fileID: 8300000, guid: 15f65f6de194195449f3e5eecd769bb4, type: 3}
+    - {fileID: 8300000, guid: a84784718c5cced498dca4ef915ca896, type: 3}
+    volume: 0.3
+    distance: 25
+  - id: DoorClose
+    clips:
+    - {fileID: 8300000, guid: cdab0c1f299705c49ad554e3ea533833, type: 3}
+    - {fileID: 8300000, guid: 0cdd1d6e007db3d468588c994dc9f14d, type: 3}
+    - {fileID: 8300000, guid: b82d93a3b6bafcb42970baf8e082e30b, type: 3}
+    volume: 0.3
+    distance: 25
+  - id: Pickup
+    clips:
+    - {fileID: 8300000, guid: 2b0c5653779f53f47bdfef4344b73cd6, type: 3}
+    - {fileID: 8300000, guid: 1adebd98321258449a4307c51780352e, type: 3}
+    volume: 0.25
+    distance: 25
+  - id: DryFire
+    clips:
+    - {fileID: 8300000, guid: bba74e54a0cee534d97da43d75900c10, type: 3}
+    - {fileID: 8300000, guid: 56d1669bab87b7845942de66f4197b44, type: 3}
+    - {fileID: 8300000, guid: 6fbb53da201995549b5599d06f3319c1, type: 3}
+    - {fileID: 8300000, guid: ef3be14e921ddb842865f8e374780ad9, type: 3}
+    - {fileID: 8300000, guid: 1a9c6ff48f0df53448795c71eb0fb84d, type: 3}
+    volume: 0.2
+    distance: 25
+  - id: Impact
+    clips:
+    - {fileID: 8300000, guid: c9b900879fa171d4eb821de6ee053020, type: 3}
+    volume: 0.28
+    distance: 25
+  - id: FleshHit
+    clips:
+    - {fileID: 8300000, guid: dd919e8283aedaf4b9ef1c91e3b924e7, type: 3}
+    - {fileID: 8300000, guid: a322d348b7b33ea43b9451a693e97b75, type: 3}
+    - {fileID: 8300000, guid: e13325721879ad0418b4ddbcb65409e8, type: 3}
+    - {fileID: 8300000, guid: 178ed3dcbb727d94aa711830f309e9f9, type: 3}
+    - {fileID: 8300000, guid: 69c9a9fffd602ee43a60df4ea572155c, type: 3}
+    volume: 0.28
+    distance: 25
+  - id: Build
+    clips:
+    - {fileID: 8300000, guid: bb5ec83ccc5c69f43b31f100278bff91, type: 3}
+    - {fileID: 8300000, guid: 623ad07c146cedd4db6b902fd1612618, type: 3}
+    volume: 0.45
+    distance: 25
+  muzzleFlash: {fileID: 1238716233860078424, guid: fd9d0fde98068224b878ef8c6472d18c, type: 3}
+  impact: {fileID: 3300187789346142684, guid: ad1762aefac7c7844a93f7d99cc13558, type: 3}
+  blood: {fileID: 2644667093100414898, guid: 04e9f0d2192f35447b251f790a662097, type: 3}
+  hostileController: {fileID: 9100000, guid: 057b37d15852f824190e5a8b05b3b26a, type: 2}
+  hostileCharacters:
+  - {fileID: 3658700511882707566, guid: 62f78c9c32dbe044ea0dc400c2e37414, type: 3}
+  - {fileID: 6880681390543658783, guid: 5c6cfc011b3c16940a2f56ab30a60761, type: 3}
+  - {fileID: 9213431813275942555, guid: 25492258a87b06a49b0feef082c68057, type: 3}
+  - {fileID: 6834953222222928093, guid: 7b567fe6fac3dff4ab6bc413330f1578, type: 3}
+  masterVolume: 0.8
